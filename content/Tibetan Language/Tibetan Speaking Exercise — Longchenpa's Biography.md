@@ -21,7 +21,7 @@ tags:
 ## ༢༽ སྐུ་བལྟམས་པ། ༼birth༽
 1308 སྟོང་ཕྲག་གཅིག་དང་སུམ་བརྒྱ་དང་བརྒྱད་ ལ་ ==Tötrong== ལ་ ==🟣སྐུ་བལྟམས==་པ་རེད།
 ཁོང་གི་==🟣ཡབ==་ ==🟣རྣལ་འབྱོར་པ==་རེད།
-སྐུ་མ་བལྟམས་==🔵གོང་ལ==་ ཁོང་གི་==🟣ཡུམ==་ལ་ ==རྨི་ལམ==་དམིགས་བསལ་གཅིག་རག་པ་རེད། རྨི་ལམ་ནི། 
+སྐུ་==🔵མ==་བལྟམས་==🔵གོང་ལ==་ ཁོང་གི་==🟣ཡུམ==་ལ་ ==རྨི་ལམ==་དམིགས་བསལ་གཅིག་རག་པ་རེད། རྨི་ལམ་ནི། 
 
 ![[Longchenpa Namthar — The Mother's Dream of the Lion.png]]
 
@@ -67,7 +67,7 @@ Longchenpa ==ཉམ་ཆུང==་ཡོད་ཙང་ Longchenpa་ལ་�
 
 ![[Himalayan Elders Beneath the Morning Sky.png]]
 
-Kumaradza གིས་ Longchenpa སློབ་ཡག་==དགའ་ཤོས==་བྱུང་པ་རེད། དེ་ནས་ Kumaradza ནས་ Semde, Longde དང་ Mengagde ཐོབ་པ་རེད། འདི་ ==Yarla Shampo== glacier ལ་བྱུང་བ་རེད།
+Kumaradza གིས་ Longchenpa སློབ་ཕྲུག་==དགའ་ཤོས==་བྱུང་པ་རེད། དེ་ནས་ Kumaradza ནས་ Semde, Longde དང་ Mengagde ཐོབ་པ་རེད། འདི་ ==Yarla Shampo== glacier ལ་བྱུང་བ་རེད།
 
 ![[Snowbound Yak Spirit and Mountain Guardian.png]]
 
@@ -119,7 +119,13 @@ Longchenpa འི་ཞབས་ཕྱི་གྱིས་ Vishu གིས་
 
 ## Questions (Comprehension)
 
-To be written.
+Who was any of his previous reincarnations?
+What did remati promise?
+In what kind of place Khandro Nyingthik wang happened?
+
+Why did he leave Sangphu nonastery?
+Who was his main teacher and remark 1 trait fromhim.
+
 
 ## Sources
 Most of the information was extracted from the following resources:
