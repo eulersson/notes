@@ -64,27 +64,30 @@ tags:
 >
 > When he was born, Remati (Palden Lhamo, wrathful Saraswati) took the baby in her arms and made a vow. The vow was: "I will protect him," she said. After that she gave the baby back to his mother, and then she vanished.
 
-## ༣༽ སྐུ་ཆུང་དུས་༼childhood༽དང་ཐོས་བསམ ༼studies༽།
+## ༣༽ སྐུ་ཆུང་དུས་༼childhood༽དང་ཐོས་བསམ་སྒོམ་གསུམ ༼studies༽།
 
 ![[Longchenpa Namthar — The boy reciting by lamplight.png]]![[3a. the renunciation at twelve.png]]
 
 ![[3b. The vision of Sarasvatī.png]]
 
-དགུང་ལོ་ 5 ==ལྔ==་ནས་ལོ་==བདུན==་བར་དུ་ ཁོང་གི་ཡབ་ནས་ ==ཀློག་རྩལ==་ སྦྱངས་པ་རེད
+དགུང་ལོ་ 5 ==ལྔ==་ནས་ལོ་==བདུན==་བར་དུ་ ཁོང་གི་ཡབ་ནས་ ==🟢ཡི་གེ་བྲིས་ཀློག==་  (compact way to say read and write) ==ཀློག་རྩལ==་ སྦྱངས་པ་རེད
 
-དགུང་ལོ་ 7 ==བདུན==་ ==🔵མ་གཏོགས་མེད་དུས་== Eight Sadhanas དང་ Hayagriva, Vajrakila དང་ Guru Rinpoche ==ཉམས་ལེན་ཐོབ==་༼རག་ (H)༽པ་རེད།
+དགུང་ལོ་ 7 ==བདུན==་ ==🟢ཙམ་ནས==་ Eight Sadhanas དང་ Hayagriva, Vajrakila དང་ Guru Rinpoche ==ཉམས་ལེན་ཐོབ==་༼རག་ (H)༽པ་རེད།
 
-དགུང་ལོ་ 9 ==དགུ==་ལ་ Prajnaparamita 20.000 སྟོང་ཕྲག་ཉི་ཤུ་པ་དང་ 8.000 སྟོང་ཕྲག་བརྒྱད་པ་ གཉིས་ཀ་  ==སོ་སོར==་ ཐེངས་མ་བརྒྱ་རེ་ ==ཐུགས་ལ་བཟུང==་ནས་ཁ་ཏོན་གནང་པ་རེད།
+དགུང་ལོ་ 9 ==དགུ==་ལ་ Prajnaparamita 20.000 སྟོང་ཕྲག་ཉི་ཤུ་པ་དང་ 8.000 སྟོང་ཕྲག་བརྒྱད་པ་ གཉིས་ཀ་  ==སོ་སོར==་ ཐེངས་མ་བརྒྱ་རེ་ ==🟢ངག་ནས་ (mouth (H)) འདོན་ནས་ཐུགས་ལ་བཟུང་པ་རེད==།
 
 དགུང་ལོ་ 12 ==བཅུ་གཉིས==་ལ་ ཁོང་ ==🔵གང་འདྲས==་སྲིད་བ་གཟིགས་པ་རེད་ཟེར་ན། ==སྦྲུལ==་ཧ་ཅང་གི་མང་པོ་ཡོད་པའི་==ཁུང་==ནང་བཞིན། ==འཛམ་གླིང==་འདི་འདྲས་གཟིགས་པ་རེད།
+- ཁོང་གིས་ སྲིད་པ་ གང་འདྲས་ གཟིགས་པ་ རེད་ཟེར་ན། ཁུང་བུ་གཅིག་གི་ནང་ལ་ སྦྲུལ་མང་པོ་ཡོད་པའི་ནང་བཞིན་གི་འཛམ་གླིང་འདི་འདྲས་གཅིག་གཟིགས་པ་རེད།
 
-དགུང་ལོ་ 12 ==བཅུ་གཉིས==་ལ་ རབ་བྱུང་པ་རེད། བསམ་ཡས་ལ།
+དགུང་ལོ་ 12 ==བཅུ་གཉིས==་ལ་ བསམ་ཡས་ལ་ རབ་==🟢དུ==་བྱུང་པ་རེད།
 
-དགུང་ལོ་ 14 ==བཅུ་བཞི==་ལ་ ==Vinaya== བསྟན་བཅོས་ བྲིས་བྱས། བསྟན་བཅོས་དེ་==🟡སློབ==་ཡག་འགོ་བཙུགས་པ་རེད།
+དགུང་ལོ་ 14 ==བཅུ་བཞི==་ལ་ ==Vinaya== བསྟན་བཅོས་ ==🔴བྲིས==་==🟢རྩོམ==་བྱས། བསྟན་བཅོས་དེ་==🟡སློབ==་ཡག་འགོ་བཙུགས་པ་རེད།
 
-==🔵ཉིན་མཚན་མེད་པར==་ བརྩོན་འགྲུས་ཆེན་པོ་གནང་ནས་ Lamdré, Six Yogas, Chakrasamvara , Maitreya's Five Treatises, Dharmakirti Logic, Madhyamaka, Prajnaparamita ལགས་སོ་པ་==🟣ཐོས་བསམ་གནང==་༼to study and reflect༽པ་རེད།
+==🔵ཉིན་མཚན་མེད་པར==་ བརྩོན་འགྲུས་ཆེན་པོ་གནང་ནས་ Lamdré, Six Yogas, Chakrasamvara , Maitreya's Five Treatises, Dharmakirti Logic, Madhyamaka, Prajnaparamita ལ་སོགས་པ་ལ་==🟣ཐོས་བསམ་སྒོམ་གསུམ་གནང==་༼to study and reflect༽པ་རེད།
 
-ཁོང་ ==དབྱངས་ཅན་མ==་༼Saraswati༽ ==🟣དག་སྣང==་ ༼pure vision༽ གཟིགས་པ་རེད། ལག་པའི་སྒང་ལ་ ==ནམ་མཁའི་ཕྱི་ཐོག་ནས==་ Mount Meru ཨ་ནི་ ==གླིང་བཞི==་༼four continents༽ དབྱངས་ཅན་མས་ ཁོང་ལ་ ==སྟོན==་པ་རེད།
+ཁོང་==🟢གིས==་ ==དབྱངས་ཅན་མ==་༼Saraswati༽ ==🟣དག་སྣང==་ ༼pure vision༽ གཟིགས་པ་རེད། 
+
+ནང་མཁའི་ཐོག་ནས་ དབྱངས་ཅན་མས་ Longchenpa ལག་པའི་སྒང་ལ་བཞག་ནས་  Mount Meru ཨ་ནི་ ==གླིང་བཞི==་༼four continents༽ ==སྟོན==་པ་རེད།
 
 > From the age of five to seven he learned to read from his father.
 >

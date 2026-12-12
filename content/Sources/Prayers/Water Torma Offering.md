@@ -49,7 +49,7 @@ aliases:
 མ་ལུས་ཁྱབ་པའི་ཟས། །
 ཆོས་ཉིད་ནུས་པའི་མཐུས་གཏོར་མ་མི་ཟད་པའི་གཏེར་དུ་སྤྲུལ་ནས་འབུལ་ལོ། །
 
-ཨོཾ་ཨཱཿཧཱུྃ། ལན་བདུན།
+ཨོཾ་ཨཱཿཧཱུྃ། ,,ལན་བདུན།,,
 
 ན་མཿསརྦ་ཏ་ཐཱ་ག་ཏ་ཨ་ཝ་ལོ་ཀི་ཏེ་སོགས། སམ་བྷ་ར་ བརྒྱ་རྩ་དང་ཆུ་ཐིགས་རིལ་བུ་དེ་མཚུངས་ཕུལ།
 
@@ -71,7 +71,7 @@ aliases:
 
 དེ་ནས་པྲེ་ཏ་ལ་དམིགས་ནས།
 
-ཨོཾ་ཛ་ལ་མེ་དཾ་སརྦ་པྲེ་ཏ་བྷྱ་སྭཱ་ཧཱ། ཚར་གསུམ།
+ཨོཾ་ཛ་ལ་མེ་དཾ་སརྦ་པྲེ་ཏ་བྷྱ་སྭཱ་ཧཱ། ,,ཚར་གསུམ།,,
 
 ཡི་དྭགས་ཀྱི་ཚོགས་གང་གཱའི་ཀླུང་གི་བྱེ་མ་སྙེད་ངོམ་ཞིང་ཚིམ་པར་གྱུར་ཅིག །
 
@@ -133,7 +133,7 @@ Through the merit of practising generosity and the rest,
 being OBL benefit for buddhahood accomplish NOM.OBL OPT
 May I attain buddhahood for the benefit of beings!
 
-སོགས་ལན་གསུམ།
+,,སོགས་ལན་གསུམ།,,
 etc. time three
 Recite this, and so on, three times.
 
@@ -233,7 +233,7 @@ Food that reaches them all, without exception:
 dharmatā potency GEN might.INS torma NEG exhaust NOM.GEN treasure OBL emanate CON offer FIN
 By the power of dharmatā's potency, I emanate the torma as an inexhaustible treasure and offer it.
 
-ཨོཾ་ཨཱཿཧཱུྃ། ལན་བདུན།
+ཨོཾ་ཨཱཿཧཱུྃ། ,,ལན་བདུན།,,
 om ah hum (Skt.) time seven
 Oṃ āḥ hūṃ, seven times.
 
@@ -297,7 +297,7 @@ The six-syllable mantra again, 108 times.
 then preta OBL focus CON
 Then, focusing on the pretas:
 
-ཨོཾ་ཛ་ལ་མེ་དཾ་སརྦ་པྲེ་ཏ་བྷྱ་སྭཱ་ཧཱ། ཚར་གསུམ།
+ཨོཾ་ཛ་ལ་མེ་དཾ་སརྦ་པྲེ་ཏ་བྷྱ་སྭཱ་ཧཱ། ,,ཚར་གསུམ།,,
 om jalam idaṃ sarva pretebhyaḥ svāhā (Skt.) time three
 Oṃ, this water to all the pretas, svāhā! Three times.
 

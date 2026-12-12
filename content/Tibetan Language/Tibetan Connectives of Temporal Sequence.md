@@ -147,7 +147,12 @@ This can be heard. It's rare and not everyone might be familiar with it:
 ལས་ཀ་==🟣བྱས==་==གཞུག་ལ==་ལྷོད་ལྷོད་བྱེད་ཨ།
 
 ### ཚར་བ་
-Be aware that ཚར་ (explored in other lesson) *to finish* (or in other contexts *already*)་can be used. In English it's often not rendered: ཁ་ལག་ཟ་==ཚར==་བའི་རྗེས་ལ་
+Be aware that ཚར་ (explored in other lesson) *to finish* (or in other contexts *already*) can be used. In English it's often not rendered: ཁ་ལག་ཟ་==ཚར==་བའི་རྗེས་ལ་
+
+
+> [!WARNING]
+> In that context ཚར་ does not mean *already* as in ཁ་ལག་བཟས་ཚར་ཡིན་པས། “Have you *already* finished eating?”
+
 
 ### Translation
 The verb part is nominalised, so the first thing that comes to mind is nominalising with *-ing*. When translating *eating* or *having eaten* is usually chosen, and even the **past conjugation** *I ate* is correct too. It's possible to be less literal and say *after your meal*.
@@ -165,6 +170,10 @@ Whatever is **closest** to the **verb** has more emphasis:
 ### Non-Verbs
 
 Same dynamics as [[#^56ff36|སྔོན་ལ་ Non-Verbs]].
+
+> [!WARNING] Don't Set In Stone
+> You might still hear nominalised non-verbs:
+> - ང་ལོ་ཁ་ཤས་ཞིང་པ་==🟣ཡིན་པའི==་རྗེས་ལ་་་ “Some years after I ==🟣was== a farmer ...”
 
 ### Negation
 
@@ -228,14 +237,14 @@ A bit uncommon, but not impossible to say *after knowing to X* or *after being a
 འབྲེལ་སྒྲ་ is often dropped.
 
 #### Verbs
-> ==🔵དགག་སྒྲ==་ + ==🟣verb== (present) + ==🟡བར་དུ་==་ + rest of the sentence
+> ==🔵དགག་སྒྲ==་ + ==🟣verb== (present) + ==🟡བར་དུ==་ + rest of the sentence
 
 མོ་རང་གི་ཨ་མ་ལགས་ནང་ལ་==🔵མ==་==🟣ཕེབས==་==🟡བར་དུ==་མོ་བློ་བདེ་པོ་བྱེད་ཐུབ་ཀྱི་ཡོད་ས་མ་རེད།
 “She probably can't relax ==🟡until== her mother ==🟣comes== home. (H)”
 
 #### Nouns
 
->  ==🟣noun== (present)+ ==🟡བར་དུ་==་ + rest of the sentence
+>  ==🟣noun== (present)+ ==🟡བར་དུ==་ + rest of the sentence
 
 👀 No need for ==🔵དགག་སྒྲ==་
 
