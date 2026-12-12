@@ -121,10 +121,10 @@ Here those particles **don't show sequence nor reason**.
 བཀྲ་ཤིས་ལགས་ཀྱིས་དེབ་ཀློག་ ==བྱས==་ / ==ནས==་ / ==སྟེ==་ ནང་ལ་བསྡད་འདུག
 “Tashi-la is staying at home reading books.” (**gerund**) / “Tashi-la is staying at home and reads books.” (**conjugation**)
 
-ཉི་མ་ལགས་ཀྱིས་ཅ་ལག་ཉོས་ \_\_\_ ཁྲོམ་ལ་ཡར་མར་འགྲོ་གི་འདུག
-- ནས་: more ཡིག་སྐད་ but popular also in ཁ་སྐད་
-- ཏེ: more ཡི་སྐད་, sounds literary if spoken
-- བྱས་: perhaps more used in ཁ་སྐད་
+ཉི་མ་ལགས་ཀྱིས་ཅ་ལག་ཉོས་ ==\_\_\_== ཁྲོམ་ལ་ཡར་མར་འགྲོ་གི་འདུག
+- ==ནས==་: more ཡིག་སྐད་ but popular also in ཁ་སྐད་
+- ==ཏེ==: more ཡི་སྐད་, sounds literary if spoken
+- ==བྱས==་: perhaps more used in ཁ་སྐད་
 
 
 #### Context Discriminates
