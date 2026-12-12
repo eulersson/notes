@@ -139,18 +139,18 @@ Here those particles **don't show sequence nor reason**.
 
 The various means of transport and moving around are described commonly with adverbial compounds. When translating *-ing* is usually chosen. And amongst particles ནས་ is used the most.
 
-ང་གོམ་པ་བརྒྱབ་ནས་ཡོང་གི་ཡོན། “I will come walking / on foot.”
+ང་གོམ་པ་བརྒྱབ་==ནས==་ཡོང་གི་ཡོན། “I will come walking / on foot.”
 
-ཁོང་ཚོ་གནམ་གྲུ་ལ་==🔵བསྡད==་==ནས==་སོག་ཡུལ་ལ་ཕྱིན་སོང་། “They went to Mongolia by plane.”
+ཁོང་ཚོ་གནམ་གྲུ་ལ་==🟣བསྡད==་==ནས==་སོག་ཡུལ་ལ་ཕྱིན་སོང་། “They went to Mongolia by plane.”
 
 > [!WARNING]
 > Remember than vehicle verbaliser བཏང་ makes you the driver as opposed to བསྡད་ (with ལ་དོན་ on the means of transportation).
 
 
 > [!NOTE] Shortcut
-> མོ་ཊ་==🔵བཏང==་==ནས==་ (driving a car) མོ་ཊ་==🟣ལ==་==🔵བསྡད==་==ནས==་  མོ་ཊ་==ནས==་ཕྱིན་པ་ཡིན།
+> མོ་ཊ་==🟣བཏང==་==ནས==་ (driving a car) མོ་ཊ་==🟢ལ==་==🟣བསྡད==་==ནས==་  མོ་ཊ་==ནས==་ཕྱིན་པ་ཡིན།
 > 
-> Also without verb! གནམ་གྲུ་==🟣ལ==་སོག་ཡུལ་==🟣ལ==་འགྲོ་ཡི་ཡིན།
+> Also without verb! གནམ་གྲུ་==🟢ལ==་སོག་ཡུལ་==🟢ལ==་འགྲོ་ཡི་ཡིན།
 
 ## Exclusivity
 
