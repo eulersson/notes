@@ -64,6 +64,8 @@ Put a small bowl on a stand in the middle of the big bowl, and pour into it:
 
 ### What goes in
 
+The water must be clean, and so must the vessel: make sure it has no impure smell, like that of meat.
+
 Add a little milk to the water, so it turns white. We can also make 4–5 *tsampa* pills and offer them: on each plate put *tsampa*, fried rice, corn..., and then add the milky water. These are the pills the text offers along with the drops of water.
 
 ### A statue in the plate
@@ -111,8 +113,8 @@ The guests fill his body at four levels, from his crown down to his lotus seat:
 
 | # | On Vairocana | Guests | Who | Why we offer to them |
 | --- | --- | --- | --- | --- |
-| 1 | Crown to throat | དཀོན་མཆོག་སྲི་ཞུའི་མགྲོན།<br>Three Jewels, guests of respect | All the pure lands, with the Three Jewels, the three roots (lama, yidam, dakini), the bodhisattvas and the arhats | To accumulate merit |
-| 2 | Heart to navel | མགོན་པོ་ཡོན་ཏན་གྱི་མགྲོན།<br>Protectors, guests of qualities | The Dharma protectors: Mahakala, Rahula, Ekajati, Dorje Lekpa[^lekpa] | To dispel obstacles |
+| 1 | Crown to throat | དཀོན་མཆོག་སྲི་ཞུའི་མགྲོན།<br>Three Jewels, guests of respect | All the pure lands, with the Three Jewels, the three roots (lama, yidam, dakini), the bodhisattvas and the arhats | To accumulate merit: as we offer, we think that the bad karma of all beings is purified and their merit completed |
+| 2 | Heart to navel | མགོན་པོ་ཡོན་ཏན་གྱི་མགྲོན།<br>Protectors, guests of qualities | The Dharma protectors: Mahakala, Rahula, Ekajati, Dorje Lekpa[^lekpa] | To dispel obstacles: as we offer, we think that they remove our obstacles and those of all beings, such as obstacles in our work |
 | 3 | Lower body | རིགས་དྲུག་སྙིང་རྗེའི་མགྲོན།<br>Six realms, guests of compassion | The beings of the six realms | To practise generosity |
 | 4 | Lotus seat | ལན་ཆགས་བུ་ལོན་གྱི་མགྲོན།<br>Karmic creditors[^creditors] | Ghosts, hungry ghosts, demons | To purify what we did in other lives, like when we were a president in the past and did wrong actions |
 
@@ -141,16 +143,6 @@ Text: [[Water Torma Offering#The Flaming Mouth dhāraṇī|The Flaming Mouth dh�
 Recite NAMAH SARVA TATHAGATA AVALOKITE OM SAMBHARA SAMBHARA HUM, and pour once each time you recite it: 108 times, offering as many drops of water and pills.
 
 ![[Water Torma — Khenpo Tsering Demonstrating the Pouring.mp4]]
-
----
-This part of the text is my further notes to process:
-
-When offering the water to the triple gem and the bodhisatvas, we must think that all bad karma from sentients beings we purify their karma and that they get completed merit. When offering to Dharma protectors, same, with the idea of the idea of removing the obstables for me and for all sentient beings. Can be obstacles like related to our jobs or work.
-
-When offering the water we must ensure that the water is clear, the pot must be clear too, ensure it doesn't have an impure smell, like that of meat, etc.
-
-
----
 
 ### 8. The rest of the text
 
