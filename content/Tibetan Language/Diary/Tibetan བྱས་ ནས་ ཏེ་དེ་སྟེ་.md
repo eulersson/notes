@@ -81,7 +81,7 @@ There's many opinions, but it seems some particles work with **negation** དག
 
 
 > [!INFO]
-> ནས་ not working well might be because since it's the འབྱུང་ཁུངས་ “source” particle, if the verb is negated, it cannot point to it's origin.
+> ནས་ not working well might be because since it's the འབྱུང་ཁུངས་ “source” particle, if the verb is negated, it cannot point to it's origin. **If there's no cause there can't be a result.**
 
 ## Adverbs
 
@@ -148,7 +148,9 @@ The various means of transport and moving around are described commonly with adv
 
 
 > [!NOTE] Shortcut
-> མོ་ཊ་==🟣བཏང==་==ནས==་ (driving a car) མོ་ཊ་==🟢ལ==་==🟣བསྡད==་==ནས==་  མོ་ཊ་==ནས==་ཕྱིན་པ་ཡིན།
+> མོ་ཊ་==🟣བཏང==་==ནས==་ (driving a car) 
+> མོ་ཊ་==🟢ལ==་==🟣བསྡད==་==ནས==་  (by car, not driving)
+> མོ་ཊ་==ནས==་ཕྱིན་པ་ཡིན། (loses the information if you were driving or not)
 > 
 > Also without verb! གནམ་གྲུ་==🟢ལ==་སོག་ཡུལ་==🟢ལ==་འགྲོ་ཡི་ཡིན།
 
