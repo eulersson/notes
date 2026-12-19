@@ -183,6 +183,8 @@ On the 10th day of the lunar calendar it's good to offer to [[Drafts/Guru Rinpoc
 
 #### Offering Chant
 
+![[Offering Chant#Audio]]
+
 ![[Offering Chant#༄༅། །སྐུ་གསུང་ཐུགས་ཡོན་ཏན་ཕྲིན་ལས་ཀྱི་མཆོད་པ། །]]
 
 #### Offering Tsok
@@ -190,6 +192,12 @@ On the 10th day of the lunar calendar it's good to offer to [[Drafts/Guru Rinpoc
 Offer something (e.g. tea) to Guru Rinpoche
 
 ![[Song of the Feast]]
+
+### Butter Lamp Offering
+
+![[Butter Lamp Offering#༄༅། །མར་མེའི་སྨོན་ལམ།]]
+
+![[Butter Lamp Offering#Audio]]
 
 ### 15th Buddha Sakyamuni Day
 
