@@ -1,4 +1,5 @@
 ---
+publish: true
 tags:
 - Longchen Nyingtik
 - offering
