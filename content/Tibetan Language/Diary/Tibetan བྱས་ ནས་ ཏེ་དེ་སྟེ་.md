@@ -170,3 +170,12 @@ Individual domains of all the three:
 | ནས་        | Because and why                 | ག་རེ་==བྱས་ནས==། <br>(lit. “Since/after/because of having done what?”)<br>ང་དེ་ལ་འགྲོ་འདོད་==🟣གྱི==་==བྱས་ནས==་སྤ་སེ་ཉོས་པ་ཡིན། <br>(Since I wanted to go there I bought tickets) |
 | བྱས་       | Comma, in lists                 | ངའི་ཨ་མ་==བྱས==། ཁོང་གི་གྲོགས་མོ་==བྱས==། ངའི་ཁྱིམ་མཚེས་==བྱས==། ==🟣ཨ་ནི==་ང། ང་ཚོ་བཞི་དགོན་པ་ལ་ཕྱིན་པ་ཡིན།                                                                       |
 | ཏེ་དེ་སྟེ་ | But                             | ཁོང་མི་སེམས་པ་བཟང་པོ་རེད་==དེ==་བློས་འཁེལ་པོ་རང་མི་འདུག<br>He is a kind guy, but he's not very reliable.                                                                           |
+
+
+> [!NOTE] Why? — Because
+> ག་རེ་==བྱས་ནས==་རྒྱ་གར་ལ་གནས་མཇལ་ལ་ཕེབས་འདོད་ཡོད། The literal meaning of བྱས་ནས་ in ག་རེ་བྱས་ནས་ “why” is not incidental, since that བྱས་ has also the **after** / **(be)cause** of the sentence that follows.
+> 
+> You answer the cause as follows: ང་བྱ་རྒོད་ཕུང་རིའི་==བྱས་ནས==་རྒྱ་གར་ལ་ངེས་པར་དུ་གནས་མཇལ་ལ་འགྲོ་འདོད་ཡོད།
+
+^6e1af5
+
