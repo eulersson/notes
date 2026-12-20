@@ -85,7 +85,8 @@ git add package.json package-lock.json
 | `.html` attachments served as pages                                   | `quartz/plugins/emitters/assets.ts`                                                                |
 | Google Analytics consent mode                                         | `quartz/plugins/emitters/componentResources.ts`                                                    |
 | Styles: Tibetan font, highlights, text size, list spacing, drawer     | `quartz/styles/custom.scss`, `quartz/styles/tibetan.scss`                                          |
-| Outline button below desktop width, where the TOC is not beside notes | `quartz/components/FloatingOutline.tsx`, its `styles/` and `scripts/`, added in `quartz.ts`        |
+| Phone top bar: smaller site title, no reader mode                     | `quartz/styles/custom.scss`                                                                        |
+| Outline button below desktop width, where the TOC is not beside notes | `quartz/components/NoteOutline.tsx`, its `styles/` and `scripts/`, added in `quartz.ts`            |
 | Tokyo Night colors, matched to the Obsidian vault's Style Settings    | theme colors in `quartz.config.yaml`, the rest in `quartz/styles/custom.scss`                      |
 
 Quartz's own components (Explorer, Search, Graph, …) are npm plugins now.
@@ -104,8 +105,8 @@ Their source is no longer in this repository, so they are adjusted through optio
   `OgImages` keeps the plugin's emitter name, `CustomOgImages`, which `quartz/components/Head.tsx` looks for to leave out its default image tags.
 - Breadcrumbs on notes whose names contain dashes or quotes, e.g. "Thought — Buddha Nature and Jesus".
 - On a phone: the Explorer drawer, with "Recent" docked at its bottom.
-- On a phone or tablet: the outline button in the bottom right corner of a note with headings, e.g. "English Class 006".
-  `FloatingOutline` lists the headings that the table-of-contents plugin's transformer stores in `fileData.toc`.
+- The outline of a note with headings, e.g. "English Class 006": on a phone an icon at the end of the top bar, after dark mode, where reader mode is hidden; on a tablet a round button in the bottom right corner.
+  `NoteOutline` lists the headings that the table-of-contents plugin's transformer stores in `fileData.toc`, and sits at the end of the left sidebar, after the Explorer, which the explorer plugin's `order: -1` moves to the front of the phone's top bar.
 - Space between list items, the same as between paragraphs, e.g. in "English Class 006", while the ` ```toc ` block in "My Buddhist Daily Practice" stays tight.
 
 Avoid en/em dashes and quotes in folder names.
