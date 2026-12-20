@@ -15,10 +15,10 @@ function currentLink(outline: HTMLElement): HTMLAnchorElement | undefined {
 
 function setOpen(outline: HTMLElement, open: boolean) {
   outline.classList.toggle("open", open)
-  outline.querySelector(".floating-outline-button")?.setAttribute("aria-expanded", String(open))
+  outline.querySelector(".note-outline-button")?.setAttribute("aria-expanded", String(open))
   if (!open) return
 
-  const sheet = outline.querySelector<HTMLElement>(".floating-outline-sheet")
+  const sheet = outline.querySelector<HTMLElement>(".note-outline-sheet")
   const current = currentLink(outline)
   for (const link of outline.querySelectorAll("a.current")) link.classList.remove("current")
   if (!sheet || !current) return
@@ -28,8 +28,8 @@ function setOpen(outline: HTMLElement, open: boolean) {
 }
 
 document.addEventListener("nav", () => {
-  for (const outline of document.querySelectorAll<HTMLElement>(".floating-outline")) {
-    const button = outline.querySelector(".floating-outline-button")
+  for (const outline of document.querySelectorAll<HTMLElement>(".note-outline")) {
+    const button = outline.querySelector(".note-outline-button")
     if (!button) continue
 
     const toggle = () => setOpen(outline, !outline.classList.contains("open"))

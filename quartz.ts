@@ -1,7 +1,7 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import * as Plugin from "./quartz/plugins"
 import RecentNotes from "./quartz/components/RecentNotes"
-import FloatingOutline from "./quartz/components/FloatingOutline"
+import NoteOutline from "./quartz/components/NoteOutline"
 import { QuartzComponent } from "./quartz/components/types"
 
 // Site settings and Quartz's plugins live in quartz.config.yaml. This file adds what YAML can't:
@@ -42,7 +42,10 @@ emitters[ogImages] = Plugin.OgImages(emitters[ogImages])
 
 export default config
 
-// The "Recent" list at the bottom of the left sidebar, on every page type that has one.
+// The outline and the "Recent" list at the end of the left sidebar, on every page type that has
+// one. The outline is the table of contents below desktop width: on a phone the left sidebar is
+// the top bar, where the Explorer moves itself first, so the outline lands after the toolbar.
+const noteOutline = NoteOutline()
 const recentNotes = RecentNotes({
   title: "Recent",
   limit: 10,
@@ -50,22 +53,17 @@ const recentNotes = RecentNotes({
   // the home page re-dates itself on every publish, so it would sit at the top permanently
   filter: (f) => f.slug !== "index",
 })
-const withRecentNotes = (left: QuartzComponent[]) => [...left, recentNotes]
+const withSidebarExtras = (left: QuartzComponent[]) => [...left, noteOutline, recentNotes]
 
 const yamlLayout = await loadQuartzLayout()
 export const layout = await loadQuartzLayout({
-  defaults: {
-    left: withRecentNotes(yamlLayout.defaults.left ?? []),
-    // the table of contents below desktop width, as a button in the corner; folder and tag pages
-    // clear the right sidebar, and have no headings anyway
-    right: [...(yamlLayout.defaults.right ?? []), FloatingOutline()],
-  },
+  defaults: { left: withSidebarExtras(yamlLayout.defaults.left ?? []) },
   // page types whose left sidebar differs from the default (folder and tag pages leave out
   // reader mode); the 404 page has an empty one and stays that way
   byPageType: Object.fromEntries(
     Object.entries(yamlLayout.byPageType)
       .filter(([, pageLayout]) => (pageLayout.left?.length ?? 0) > 0)
-      .map(([pageType, pageLayout]) => [pageType, { left: withRecentNotes(pageLayout.left!) }]),
+      .map(([pageType, pageLayout]) => [pageType, { left: withSidebarExtras(pageLayout.left!) }]),
   ),
 })
 

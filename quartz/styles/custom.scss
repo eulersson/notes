@@ -339,6 +339,22 @@ article img {
   }
 }
 
+// The top bar on a phone: the left sidebar's row of Explorer button, site title, search, dark
+// mode and the note's outline (NoteOutline).
+@media all and ($mobile) {
+  // 24px instead of the page-title plugin's 28px, to leave the toolbar room
+  .page-title {
+    font-size: 1.5rem;
+  }
+
+  // Reader mode fades both sidebars out until the pointer hovers them. A phone has no hover, so
+  // there it only made the top bar invisible (and the outline with it); the outline takes its
+  // place. Each toolbar member sits in a wrapper of the toolbar's Flex, hence `:has`.
+  .flex-component > div:has(> .readermode) {
+    display: none;
+  }
+}
+
 // Explorer. The explorer plugin brings its own styles; these adjust them.
 
 // Suppress iOS double-tap-to-zoom: the toggle swaps the layout underneath the
