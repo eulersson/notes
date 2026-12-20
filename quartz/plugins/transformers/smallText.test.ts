@@ -27,6 +27,16 @@ describe("findSmallSpans", () => {
     assert.deepStrictEqual(spans("trailing ,,"), [])
   })
 
+  test("the closing delimiter may follow a space", () => {
+    assert.deepStrictEqual(spans(",,mother ,,"), [",,mother ,,"])
+    assert.deepStrictEqual(spans(",,a ,, b"), [",,a ,,"])
+    assert.deepStrictEqual(spans(",,a ,, ,,b ,,"), [",,a ,,", ",,b ,,"])
+    assert.deepStrictEqual(spans(",,a ,,\nb"), [",,a ,,"])
+    // A `,,` that could open a span does not close one.
+    assert.deepStrictEqual(spans(",,a ,,b,,"), [",,a ,,b,,"])
+    assert.deepStrictEqual(spans(",,a ,,b"), [])
+  })
+
   test("extra commas stay literal", () => {
     assert.deepStrictEqual(spans(",,,x,,"), [])
     assert.deepStrictEqual(spans(",,,,"), [])
@@ -41,6 +51,13 @@ describe("findSmallSpans", () => {
 describe("SmallText", () => {
   test("wraps plain text", () => {
     assert.strictEqual(render("a ,,small,, b"), "<p>a <small>small</small> b</p>")
+  })
+
+  test("keeps a space before the closing delimiter", () => {
+    assert.strictEqual(
+      render(",,ཡབ། father ཡུམ། mother ,,"),
+      "<p><small>ཡབ། father ཡུམ། mother </small></p>",
+    )
   })
 
   test("wraps across inline formatting", () => {
