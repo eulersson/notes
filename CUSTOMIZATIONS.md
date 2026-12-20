@@ -12,6 +12,34 @@ The custom code is compiled together with Quartz, like in Quartz 4: there are no
 | `main`   | `custom` plus `content/`; Cloudflare Pages deploys it (see DEPLOYMENT.md) |
 | `v4`     | Upstream Quartz 4, kept for history                                       |
 
+## Making a change
+
+Every change to the code, styles, config or these docs is committed on `custom`, never on `main`.
+`main` gets code only by merging `custom`; its own commits are the exporter's, under `content/`.
+That keeps all the customizations in one branch, which an upgrade merges `v5` into.
+
+`custom` has no notes, so edit and preview while `main` is checked out, then carry the edits over before committing:
+
+```sh
+git checkout main && git pull
+npx quartz build --serve       # edit, and look at the site with the notes
+npx tsc --noEmit && npm test
+git checkout custom            # the uncommitted edits come along; content/ leaves the working tree
+git add <the changed files> && git commit
+git push origin custom
+git checkout main && git pull && git merge custom
+git push origin main
+```
+
+`git checkout custom` carries the edits over because the two branches hold the same files outside `content/`.
+It refuses if an edit touches a file that differs between them: then merge `custom` into `main` first.
+
+Once `main` is merged, this lists what differs between the two outside `content/`, and prints nothing:
+
+```sh
+git diff --stat custom main -- . ':!content'
+```
+
 ## Upgrading Quartz
 
 ```sh
@@ -56,7 +84,8 @@ git add package.json package-lock.json
 | Transcluding sections of the same note                                | `quartz/components/renderPage.tsx`                                                                 |
 | `.html` attachments served as pages                                   | `quartz/plugins/emitters/assets.ts`                                                                |
 | Google Analytics consent mode                                         | `quartz/plugins/emitters/componentResources.ts`                                                    |
-| Styles: Tibetan font, highlights, text size, mobile drawer            | `quartz/styles/custom.scss`, `quartz/styles/tibetan.scss`                                          |
+| Styles: Tibetan font, highlights, text size, list spacing, drawer     | `quartz/styles/custom.scss`, `quartz/styles/tibetan.scss`                                          |
+| Outline button below desktop width, where the TOC is not beside notes | `quartz/components/FloatingOutline.tsx`, its `styles/` and `scripts/`, added in `quartz.ts`        |
 | Tokyo Night colors, matched to the Obsidian vault's Style Settings    | theme colors in `quartz.config.yaml`, the rest in `quartz/styles/custom.scss`                      |
 
 Quartz's own components (Explorer, Search, Graph, …) are npm plugins now.
@@ -75,6 +104,9 @@ Their source is no longer in this repository, so they are adjusted through optio
   `OgImages` keeps the plugin's emitter name, `CustomOgImages`, which `quartz/components/Head.tsx` looks for to leave out its default image tags.
 - Breadcrumbs on notes whose names contain dashes or quotes, e.g. "Thought — Buddha Nature and Jesus".
 - On a phone: the Explorer drawer, with "Recent" docked at its bottom.
+- On a phone or tablet: the outline button in the bottom right corner of a note with headings, e.g. "English Class 006".
+  `FloatingOutline` lists the headings that the table-of-contents plugin's transformer stores in `fileData.toc`.
+- Space between list items, the same as between paragraphs, e.g. in "English Class 006", while the ` ```toc ` block in "My Buddhist Daily Practice" stays tight.
 
 Avoid en/em dashes and quotes in folder names.
 Folder pages and breadcrumbs work out folder paths with Quartz's stock rules, which keep those characters, so such a folder would not list its notes.
