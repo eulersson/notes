@@ -64,9 +64,10 @@ function isSkipped(element: Element): boolean {
 /**
  * Find every `,,small text,,` span in `text`.
  *
- * Like `**bold**`, the opening delimiter must be followed, and the closing one
- * preceded, by something other than whitespace or a comma, so `a ,, b` and `,,,`
- * stay literal. Spans never cross a line break and do not nest.
+ * Like `**bold**`, the opening delimiter must be followed by something other than
+ * whitespace or a comma, so `a ,, b` and `,,,` stay literal. The closing one may
+ * follow a space, as in `,,text ,,`, unless it could open a span itself.
+ * Spans never cross a line break and do not nest.
  */
 export function findSmallSpans(text: string): SmallSpan[] {
   const spans: SmallSpan[] = []
@@ -98,11 +99,22 @@ function findClose(text: string, from: number): number {
   // Content is at least one character long.
   let at = text.indexOf(DELIMITER, from + 1)
   while (at !== -1 && at + DELIMITER.length <= limit) {
-    if (!isBoundary(text.charAt(at - 1))) return at
+    if (canClose(text, at)) return at
     at = text.indexOf(DELIMITER, at + 1)
   }
 
   return -1
+}
+
+/**
+ * A closing delimiter follows the content directly, or follows whitespace when
+ * whitespace, a comma or the line's end comes right after it: `,,a ,,b,,` stays
+ * one span, since its middle `,,` could open one.
+ */
+function canClose(text: string, at: number): boolean {
+  const before = text.charAt(at - 1)
+  if (before === ",") return false
+  return !/\s/.test(before) || !canOpen(text, at)
 }
 
 function isBoundary(char: string): boolean {

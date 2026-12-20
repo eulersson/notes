@@ -223,6 +223,23 @@ article img {
   }
 }
 
+// List items are spaced like paragraphs: 1em between items, between an item's text and its
+// nested list, and between the paragraphs of a loose item. A list already takes 1em from the
+// paragraph before it and after it through its own margins. Scoped to the rendered note, in the
+// page and in hover previews, so folder listings and the sidebars keep their own spacing.
+.markdown-rendered {
+  & li + li,
+  & li > :is(ul, ol),
+  & li > p + * {
+    margin-top: 1em;
+  }
+
+  // The ```toc and ```recent-notes blocks below set their own, tighter spacing.
+  & :is(.toc-block, .recent-notes-block) :is(li + li, li > :is(ul, ol)) {
+    margin-top: 0;
+  }
+}
+
 // Rendered by the RecentNotesBlock transformer from a ```recent-notes fence.
 // Deliberately not `.recent-notes` — that class belongs to the built-in
 // RecentNotes sidebar component.

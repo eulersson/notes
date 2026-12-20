@@ -1,6 +1,7 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import * as Plugin from "./quartz/plugins"
 import RecentNotes from "./quartz/components/RecentNotes"
+import FloatingOutline from "./quartz/components/FloatingOutline"
 import { QuartzComponent } from "./quartz/components/types"
 
 // Site settings and Quartz's plugins live in quartz.config.yaml. This file adds what YAML can't:
@@ -53,7 +54,12 @@ const withRecentNotes = (left: QuartzComponent[]) => [...left, recentNotes]
 
 const yamlLayout = await loadQuartzLayout()
 export const layout = await loadQuartzLayout({
-  defaults: { left: withRecentNotes(yamlLayout.defaults.left ?? []) },
+  defaults: {
+    left: withRecentNotes(yamlLayout.defaults.left ?? []),
+    // the table of contents below desktop width, as a button in the corner; folder and tag pages
+    // clear the right sidebar, and have no headings anyway
+    right: [...(yamlLayout.defaults.right ?? []), FloatingOutline()],
+  },
   // page types whose left sidebar differs from the default (folder and tag pages leave out
   // reader mode); the 404 page has an empty one and stays that way
   byPageType: Object.fromEntries(
