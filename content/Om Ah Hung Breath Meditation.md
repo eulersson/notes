@@ -1,7 +1,7 @@
 ---
 publish: true
 links:
-- [[Khenpo Urgyen Tsering]]
+- "[[Khenpo Tsering]]"
 tags:
 - meditation
 - dzogchen

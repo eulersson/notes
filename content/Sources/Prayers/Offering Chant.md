@@ -32,6 +32,11 @@ tags:
 འཁོར་བ་སྡུག་བསྔལ་གྱི་རྒྱ་མཚོ་སྐེམ་པར་ཤོག །
 འཁོར་བ་སྡུག་བསྔལ་གྱི་རྒྱུ་མཚོ་སྐེམ་པར་ཤོག །
 
+བདེ་ན་བདེ་བ་ཚོགས་སུ་བསྔོ། །
+བདེ་བ་ཆེན་པོས་ནམ་མཁའ་ཁྱབ་པར་ཤོག །
+སྡུག་ན་སྡུག་བསྔལ་བདག་གིས་ཁུར། །
+འཁོར་བ་སྡུག་བསྔལ་གྱི་རྒྱ་མཚོ་སྐེམ་པར་ཤོག །
+
 ## Translation
 
 སྟོང་གསུམ་རབ་འབྱམས་འཇིག་རྟེན་ཐམས་ཅད་དུ ། །
@@ -97,6 +102,19 @@ May the ocean of samsaric pain be completely dried.
 
 འཁོར་བ་སྡུག་བསྔལ་གྱི་རྒྱུ་མཚོ་སྐེམ་པར་ཤོག །
 May the ocean of samsaric causes be utterly exhausted.
+
+
+བདེ་ན་བདེ་བ་ཚོགས་སུ་བསྔོ། །
+May all happiness and well-being gather and increase.
+
+བདེ་བ་ཆེན་པོས་ནམ་མཁའ་ཁྱབ་པར་ཤོག །
+May the great bliss pervade the whole of space.
+
+སྡུག་ན་སྡུག་བསྔལ་བདག་གིས་ཁུར། །
+When suffering arises, may I take it upon myself.
+
+འཁོར་བ་སྡུག་བསྔལ་གྱི་རྒྱ་མཚོ་སྐེམ་པར་ཤོག །
+May the ocean of samsaric pain be completely dried.
 
 ## Audio
 

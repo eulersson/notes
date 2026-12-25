@@ -7,7 +7,7 @@ aliases:
 - Prayers Before and After Class
 ---
 
-The prayers recited before and after [[Khenpo Orgyen Tsering]]'s class.
+The prayers recited before and after [[Khenpo Tsering]]'s class.
 
 ## Table of Contents
 

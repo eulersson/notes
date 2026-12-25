@@ -61,6 +61,8 @@ This is the book we are using for the online course at SINI and below you will f
 	- [[Tibetan Connectives of Temporal Sequence]]
 - Lesson 23
 	- [[Tibetan Language/Diary/Tibetan བྱས་ ནས་ ཏེ་དེ་སྟེ་|Tibetan བྱས་ ནས་ ཏེ་དེ་སྟེ་]]
+- Lesson 24
+	- [[Tibetan Nominalizers སྟངས་ ཚུལ་ སྲོལ་]]
 
 > [!NOTE] Sentences
 > I collected sentences in this [Anki deck](https://ankiweb.net/shared/info/306915111) if you want to practice them.

@@ -195,10 +195,14 @@ Offer something (e.g. tea) to Guru Rinpoche
 
 ### Butter Lamp Offering
 
-![[Butter Lamp Offering#༄༅། །མར་མེའི་སྨོན་ལམ།]]
-
 ![[Butter Lamp Offering#Audio]]
 
+![[Butter Lamp Offering#༄༅། །མར་མེའི་སྨོན་ལམ།]]
+### Offering Chant
+
+![[Offering Chant#Audio]]
+
+![[Offering Chant#༄༅། །སྐུ་གསུང་ཐུགས་ཡོན་ཏན་ཕྲིན་ལས་ཀྱི་མཆོད་པ། །]]
 ### 15th Buddha Sakyamuni Day
 
 #### 108 Buddha Sakyamuni Mantra

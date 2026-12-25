@@ -1,5 +1,7 @@
 ---
 publish: true
+links:
+- "[[Khenpo Tsering]]"
 tags:
 - Longchen Nyingtik
 - offering
