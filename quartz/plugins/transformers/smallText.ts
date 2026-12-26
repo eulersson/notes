@@ -2,10 +2,17 @@ import { QuartzTransformerPlugin } from "../types"
 import { Element, ElementContent, Root, Text } from "hast"
 import { toString } from "hast-util-to-string"
 
-// Renders `,,small text,,` as `<small>small text</small>`. Mirrors the
+// Renders `,,small text,,` as `<small>small text</small>`, and `;;a gloss;;`, the word-by-word
+// reading of a Tibetan line, as `<small class="gloss">a gloss</small>`. Mirrors the
 // obsidian-small-text plugin, which does the same in Obsidian's reading view.
 
-const DELIMITER = ",,"
+export const SMALL = ",,"
+export const GLOSS = ";;"
+
+/** Both are one character, twice. */
+type Delimiter = typeof SMALL | typeof GLOSS
+
+const DELIMITERS: readonly Delimiter[] = [SMALL, GLOSS]
 
 // Stands in for anything that is not plain text (inline code, a link, bold
 // text…) when scanning, so a span can wrap it but never find a delimiter inside it.
@@ -13,7 +20,7 @@ const PLACEHOLDER = "￼"
 
 const SKIPPED_TAGS = new Set(["code", "pre", "kbd", "script", "style", "svg", "math"])
 
-interface SmallSpan {
+interface Span {
   /** Offset of the opening delimiter. */
   from: number
   /** Offset just past the closing delimiter. */
@@ -43,9 +50,11 @@ export const SmallText: QuartzTransformerPlugin = () => {
 
 export function wrapSmallText(node: Root | Element) {
   if (node.type === "element" && isSkipped(node)) return
-  if (!toString(node).includes(DELIMITER)) return
+  const text = toString(node)
+  const delimiters = DELIMITERS.filter((delimiter) => text.includes(delimiter))
+  if (delimiters.length === 0) return
 
-  wrapSpans(node.children as ElementContent[])
+  for (const delimiter of delimiters) wrapSpans(node.children as ElementContent[], delimiter)
 
   // Also visits the new <small> elements, which may hold spans nested in bold text and the like.
   for (const child of node.children) {
@@ -62,45 +71,48 @@ function isSkipped(element: Element): boolean {
 }
 
 /**
- * Find every `,,small text,,` span in `text`.
+ * Find every span of `text` between two of these delimiters, like `,,small text,,`.
  *
  * Like `**bold**`, the opening delimiter must be followed by something other than
- * whitespace or a comma, so `a ,, b` and `,,,` stay literal. The closing one may
+ * whitespace or its own character, so `a ,, b` and `,,,` stay literal. The closing one may
  * follow a space, as in `,,text ,,`, unless it could open a span itself.
  * Spans never cross a line break and do not nest.
  */
-export function findSmallSpans(text: string): SmallSpan[] {
-  const spans: SmallSpan[] = []
-  let open = text.indexOf(DELIMITER)
+export function findSpans(text: string, delimiter: Delimiter): Span[] {
+  const spans: Span[] = []
+  let open = text.indexOf(delimiter)
 
   while (open !== -1) {
-    const close = canOpen(text, open) ? findClose(text, open + DELIMITER.length) : -1
+    const close = canOpen(text, open, delimiter)
+      ? findClose(text, open + delimiter.length, delimiter)
+      : -1
     if (close === -1) {
-      open = text.indexOf(DELIMITER, open + 1)
+      open = text.indexOf(delimiter, open + 1)
     } else {
-      spans.push({ from: open, to: close + DELIMITER.length })
-      open = text.indexOf(DELIMITER, close + DELIMITER.length)
+      spans.push({ from: open, to: close + delimiter.length })
+      open = text.indexOf(delimiter, close + delimiter.length)
     }
   }
 
   return spans
 }
 
-function canOpen(text: string, at: number): boolean {
-  const after = text.charAt(at + DELIMITER.length)
-  return text.charAt(at - 1) !== "," && after !== "" && !isBoundary(after)
+function canOpen(text: string, at: number, delimiter: Delimiter): boolean {
+  const char = delimiter.charAt(0)
+  const after = text.charAt(at + delimiter.length)
+  return text.charAt(at - 1) !== char && after !== "" && after !== char && !/\s/.test(after)
 }
 
 /** Offset of the delimiter closing a span whose content starts at `from`, or -1. */
-function findClose(text: string, from: number): number {
+function findClose(text: string, from: number, delimiter: Delimiter): number {
   const lineEnd = text.indexOf("\n", from)
   const limit = lineEnd === -1 ? text.length : lineEnd
 
   // Content is at least one character long.
-  let at = text.indexOf(DELIMITER, from + 1)
-  while (at !== -1 && at + DELIMITER.length <= limit) {
-    if (canClose(text, at)) return at
-    at = text.indexOf(DELIMITER, at + 1)
+  let at = text.indexOf(delimiter, from + 1)
+  while (at !== -1 && at + delimiter.length <= limit) {
+    if (canClose(text, at, delimiter)) return at
+    at = text.indexOf(delimiter, at + 1)
   }
 
   return -1
@@ -108,21 +120,17 @@ function findClose(text: string, from: number): number {
 
 /**
  * A closing delimiter follows the content directly, or follows whitespace when
- * whitespace, a comma or the line's end comes right after it: `,,a ,,b,,` stays
+ * whitespace, its own character or the line's end comes right after it: `,,a ,,b,,` stays
  * one span, since its middle `,,` could open one.
  */
-function canClose(text: string, at: number): boolean {
+function canClose(text: string, at: number, delimiter: Delimiter): boolean {
   const before = text.charAt(at - 1)
-  if (before === ",") return false
-  return !/\s/.test(before) || !canOpen(text, at)
-}
-
-function isBoundary(char: string): boolean {
-  return char === "," || /\s/.test(char)
+  if (before === delimiter.charAt(0)) return false
+  return !/\s/.test(before) || !canOpen(text, at, delimiter)
 }
 
 /** Wrap the spans formed by a parent's own children, so a span can reach across `**bold**` or a link. */
-function wrapSpans(children: ElementContent[]) {
+function wrapSpans(children: ElementContent[], delimiter: Delimiter) {
   const runs: TextRun[] = []
   let flat = ""
 
@@ -137,23 +145,28 @@ function wrapSpans(children: ElementContent[]) {
 
   // Later spans first: splicing them out leaves the indices and offsets
   // recorded for earlier spans untouched.
-  for (const span of findSmallSpans(flat).reverse()) {
-    const open = locate(runs, span.from)
-    const close = locate(runs, span.to - DELIMITER.length)
-    if (open && close) wrap(children, open, close)
+  for (const span of findSpans(flat, delimiter).reverse()) {
+    const open = locate(runs, span.from, delimiter)
+    const close = locate(runs, span.to - delimiter.length, delimiter)
+    if (open && close) wrap(children, open, close, delimiter)
   }
 }
 
 /** Position of the delimiter at `offset`, unless it straddles two text nodes. */
-function locate(runs: TextRun[], offset: number): TextPosition | undefined {
-  const run = runs.find((r) => r.start <= offset && offset + DELIMITER.length <= r.end)
+function locate(runs: TextRun[], offset: number, delimiter: Delimiter): TextPosition | undefined {
+  const run = runs.find((r) => r.start <= offset && offset + delimiter.length <= r.end)
   return run && { index: run.index, offset: offset - run.start }
 }
 
-function wrap(children: ElementContent[], open: TextPosition, close: TextPosition) {
+function wrap(
+  children: ElementContent[],
+  open: TextPosition,
+  close: TextPosition,
+  delimiter: Delimiter,
+) {
   const openText = (children[open.index] as Text).value
   const closeText = (children[close.index] as Text).value
-  const contentStart = open.offset + DELIMITER.length
+  const contentStart = open.offset + delimiter.length
 
   const content =
     open.index === close.index
@@ -167,7 +180,7 @@ function wrap(children: ElementContent[], open: TextPosition, close: TextPositio
   const small: Element = {
     type: "element",
     tagName: "small",
-    properties: {},
+    properties: delimiter === GLOSS ? { className: ["gloss"] } : {},
     children: content.filter(isNotEmpty),
   }
 
@@ -177,7 +190,7 @@ function wrap(children: ElementContent[], open: TextPosition, close: TextPositio
     ...[
       text(openText.slice(0, open.offset)),
       small,
-      text(closeText.slice(close.offset + DELIMITER.length)),
+      text(closeText.slice(close.offset + delimiter.length)),
     ].filter(isNotEmpty),
   )
 }

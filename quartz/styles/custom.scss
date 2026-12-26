@@ -161,6 +161,11 @@ article blockquote:not(.callout) {
   }
 }
 
+// A gloss, `;;like this;;`: small, and quieter than the text it explains. As in the vault.
+small.gloss {
+  color: var(--gray);
+}
+
 // Images are always centered — no alias needed.
 article img {
   display: block;

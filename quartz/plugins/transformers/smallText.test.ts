@@ -6,7 +6,7 @@ import remarkBreaks from "remark-breaks"
 import remarkRehype from "remark-rehype"
 import { toHtml } from "hast-util-to-html"
 import { Root } from "hast"
-import { findSmallSpans, wrapSmallText } from "./smallText"
+import { GLOSS, SMALL, findSpans, wrapSmallText } from "./smallText"
 
 function render(markdown: string): string {
   const processor = unified().use(remarkParse).use(remarkBreaks).use(remarkRehype)
@@ -15,11 +15,11 @@ function render(markdown: string): string {
   return toHtml(tree)
 }
 
-function spans(text: string): string[] {
-  return findSmallSpans(text).map(({ from, to }) => text.slice(from, to))
+function spans(text: string, delimiter: typeof SMALL | typeof GLOSS = SMALL): string[] {
+  return findSpans(text, delimiter).map(({ from, to }) => text.slice(from, to))
 }
 
-describe("findSmallSpans", () => {
+describe("findSpans", () => {
   test("delimiters must hug their content", () => {
     assert.deepStrictEqual(spans("a ,,small,, b"), [",,small,,"])
     assert.deepStrictEqual(spans(",,two words,, and ,,more,,"), [",,two words,,", ",,more,,"])
@@ -46,6 +46,14 @@ describe("findSmallSpans", () => {
   test("spans stay on one line", () => {
     assert.deepStrictEqual(spans(",,a\nb,,"), [])
   })
+
+  test("a gloss follows the same rules, with semicolons", () => {
+    assert.deepStrictEqual(spans(";;heap* torma OBL;;", GLOSS), [";;heap* torma OBL;;"])
+    assert.deepStrictEqual(spans(";;a, b; c;;", GLOSS), [";;a, b; c;;"])
+    assert.deepStrictEqual(spans(";;one ,,two,, three;;", GLOSS), [";;one ,,two,, three;;"])
+    assert.deepStrictEqual(spans("x) a ;;", GLOSS), [])
+    assert.deepStrictEqual(spans(";;;x;;", GLOSS), [])
+  })
 })
 
 describe("SmallText", () => {
@@ -67,6 +75,17 @@ describe("SmallText", () => {
     )
     assert.strictEqual(render("**,,b,,**"), "<p><strong><small>b</small></strong></p>")
     assert.strictEqual(render("[,,link,,](x)"), '<p><a href="x"><small>link</small></a></p>')
+  })
+
+  test("wraps a gloss, alone or with small text", () => {
+    assert.strictEqual(
+      render("བདག་ནི། །\n;;1sg TOP;;\nI"),
+      '<p>བདག་ནི། །<br>\n<small class="gloss">1sg TOP</small><br>\nI</p>',
+    )
+    assert.strictEqual(
+      render(";;a ,,b,, c;; and ,,d ;;e;; f,,"),
+      '<p><small class="gloss">a <small>b</small> c</small> and <small>d <small class="gloss">e</small> f</small></p>',
+    )
   })
 
   test("leaves code alone", () => {
