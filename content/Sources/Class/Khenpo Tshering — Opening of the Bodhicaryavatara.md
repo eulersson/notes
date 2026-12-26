@@ -12,6 +12,7 @@ Khenpo Tshering's class of 21 December 2026 on the opening of Shantideva's *[[En
 It follows [[Khenpo Tshering — Shantideva|his introduction on the life of Shantideva]].
 It is translated from Khenpo's Tibetan and checked against the interpreter's English.
 What only the interpreter says is in its own boxes.
+The whole class, word for word as it was recognised, is in [[Khenpo Tshering — Opening of the Bodhicaryavatara — Transcript|its transcript]].
 
 In short:
 

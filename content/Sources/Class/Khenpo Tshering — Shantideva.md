@@ -14,6 +14,7 @@ aliases:
 Khenpo Tshering's class of 18 December 2026 on the life of [[Shantideva]], an introduction before starting the *[[Entering the Conduct of the Bodhisattvas|Bodhicaryavatara]]* ([video](https://www.youtube.com/watch?v=NTxOzLoyrIs)).
 It is translated from Khenpo's Tibetan and checked against the interpreter's English.
 What only the interpreter says is in its own boxes.
+The whole class, word for word as it was recognised, is in [[Khenpo Tshering — Shantideva — Transcript|its transcript]].
 After the class, Khenpo sent us a text with the same seven stories: [[7 Wondrous Stories of Shantideva]].
 
 In short:
