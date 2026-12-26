@@ -11,9 +11,10 @@ aliases:
 - ངོ་མཚར་བའི་གཏམ་བདུན།
 ---
 
-Khenpo Tshering's class of 18 December 2026 on the life of [[Shantideva]], an introduction before starting the *Bodhicaryavatara* ([video](https://www.youtube.com/watch?v=NTxOzLoyrIs)).
+Khenpo Tshering's class of 18 December 2026 on the life of [[Shantideva]], an introduction before starting the *[[Entering the Conduct of the Bodhisattvas|Bodhicaryavatara]]* ([video](https://www.youtube.com/watch?v=NTxOzLoyrIs)).
 It is translated from Khenpo's Tibetan and checked against the interpreter's English.
 What only the interpreter says is in its own boxes.
+After the class, Khenpo sent us a text with the same seven stories: [[7 Wondrous Stories of Shantideva]].
 
 In short:
 
@@ -331,7 +332,7 @@ A hundred and twenty-eight commentaries on it were written there.
 
 When did it come to Tibet?
 It was when Guru Rinpoche, King Trisong Detsen and Shantarakshita were there together.
-The words of the Buddha and many of the Indian treatises were being translated then, and this text was translated at that time too.
+The words of the Buddha and many of the Indian treatises were being translated then, and this text was translated at that time too.[^three]
 
 > [!quote] Added by the interpreter
 > This was at Samye Monastery.
@@ -353,4 +354,5 @@ Next time we start on the text itself.
 [^verse]: Chapter 9, verse 34: གང་ཚེ་དངོས་དང་དངོས་མེད་དག།
 [^ten]: The automatic Tibetan transcript has “fourteen” here, but the interpreter clearly says ten, and the text has ten chapters.
 [^method]: “Means” is ཐབས་ཤེས།, “method” in the interpreter's English, and “miracles” is རྫུ་འཕྲུལ།, “magic” in the interpreter's.
+[^three]: In [[Khenpo Tshering — Opening of the Bodhicaryavatara|the next class]], Khenpo said that it was translated into Tibetan three times. This was the first, and the other two came later.
 [^dates]: Khenpo reads these dates from a note. Scholars usually give only “8th century”.

@@ -146,10 +146,22 @@ Recite NAMAH SARVA TATHAGATA AVALOKITE OM SAMBHARA SAMBHARA HUM, and pour once e
 
 ![[Water Torma — Khenpo Tsering Demonstrating the Pouring.mp4]]
 
-### 8. The rest of the text
+### 8. The four tathāgatas
+
+Text: [[Water Torma Offering#The four tathāgatas|The four tathāgatas]], from དེ་བཞིན་གཤེགས་པ་རིན་ཆེན་མང་ལ་ཕྱག་འཚལ་ལོ།
+
+Focusing on the guests below, recite the names of four tathāgatas. In December 2026 Khenpo sent us what reciting each name does for the pretas:
+
+| Tathāgata | What reciting the name does for the pretas |
+| --- | --- |
+| Many Jewels<br>རིན་ཆེན་མང། | It ends their poverty and their suffering of hunger and thirst, and gives them wealth that never runs out.<br>འདི་བརྗོད་པས་ཡི་དྭགས་ཀྱི་དབུལ་ཕོངས་དང་ཟས་སྐོམ་གྱི་སྡུག་བསྔལ་སེལ་ནས་ལོངས་སྤྱོད་མི་ཟད་པར་བྱེད། |
+| Sublimely Beautiful Form<br>གཟུགས་མཛེས་དམ་པ། | It ends their suffering of ugliness and weakness, and makes their form beautiful.<br>འདི་བརྗོད་པས་ཡི་དྭགས་གཟུགས་ངན་པ་དང་ཉམ་ཆུང་བའི་སྡུག་བསྔལ་བསལ་ནས་གཟུགས་མཛེས་པར་བྱེད། |
+| Boundless Body<br>སྐུ་འབྱམས་ཀླས། | It ends the suffering of their narrow throats and of the fire that blazes from their mouths, so they can eat and drink.<br>འདི་བརྗོད་པས་ཡི་དྭགས་མགྲིན་པ་ཕྲ་བ་དང་ཁ་ནས་མེ་འབར་བའི་སྡུག་བསྔལ་བསལ་ནས་ཟས་སྐོམ་ཟ་ཐུབ་པར་བྱེད། |
+| Free From All Fear<br>འཇིགས་པ་ཐམས་ཅད་ཡོངས་སུ་བྲལ་བའི་ལྷ། | It dispels all their terrors and the fear of being harmed.<br>འདི་བརྗོད་པས་ཡི་དྭགས་ཀྱི་འཇིགས་སྐྲག་དང་གནོད་པའི་འཇིགས་པ་ཐམས་ཅད་སེལ་བར་བྱེད། |
+
+### 9. The rest of the text
 
 The class notes stop here; the text goes on:
-- [[Water Torma Offering#The four tathāgatas|The four tathāgatas]]: focusing on the guests below, recite the names of four tathāgatas.
 - [[Water Torma Offering#Giving water|Giving water]]: a stream of milk flows from Avalokiteshvara's hand to the pretas; recite OM MANI PADME HUM HRIH 108 times.
 - [[Water Torma Offering#Giving to the pretas|Giving to the pretas]]: OM JALAM IDAM SARVA PRETEBHYAH SVAHA, three times.
 - [[Water Torma Offering#Giving the Dharma|Giving the Dharma]]: the verse "Commit no harmful deed whatsoever…".

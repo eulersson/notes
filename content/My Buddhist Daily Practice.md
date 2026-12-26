@@ -191,6 +191,8 @@ On the 10th day of the lunar calendar it's good to offer to [[Drafts/Guru Rinpoc
 
 Offer something (e.g. tea) to Guru Rinpoche
 
+What each part of the feast is for: [[Khenpo Tshering — 5 Parts of the Feast Offering]]
+
 ![[Song of the Feast]]
 
 ### Butter Lamp Offering

@@ -11,7 +11,10 @@ My notes from the teachings of [[Khenpo Tsering]].
 
 ## The Way of the Bodhisattva
 
+- [[Entering the Conduct of the Bodhisattvas]], the text
 - [[Khenpo Tshering — Shantideva|Introduction: the life of Shantideva]]
+- [[Khenpo Tshering — Opening of the Bodhicaryavatara|Title to verse 3]]: the title, the homages, and composing without pride
+- [[Khenpo Tshering — The Precious Human Body|The precious human body]]: the eighteen freedoms and advantages of verse 4
 
 ## Mind training
 
@@ -40,4 +43,5 @@ My notes from the teachings of [[Khenpo Tsering]].
 
 - [[Khenpo Tsering — Water Offering|Water Offering]]
 	- [[Sur Offering Instead of Pesticides and Hail]]
+- [[Khenpo Tshering — 5 Parts of the Feast Offering|Feast offering]]: its five parts, and what each is for
 - [[Prayer Before & After Khenpo Tsering Class|Prayers before and after class]]
