@@ -30,6 +30,8 @@ In short:
 
 ## Why the benefits come first
 
+For the sake of all sentient beings, please first give rise to bodhicitta, and then listen.
+
 We have reached the main text.
 It has ten chapters, and today we start the first, which explains the benefits of [[Bodhicitta|bodhicitta]] (བྱང་ཆུབ་སེམས་ཀྱི་ཕན་ཡོན།).
 
@@ -53,8 +55,8 @@ If bodhicitta is to arise, in what kind of person does it have to arise, and in 
 So there are two supports, the support of the body (ལུས་རྟེན།) and the support of the mind (སེམས་རྟེན།), and they are explained first.
 
 Khenpo takes the interpreter as his example.
-If bodhicitta arises in him, he is the support for it.
-His human body, with the eighteen freedoms and advantages, is the support of the body.
+If bodhicitta arises in the interpreter, the interpreter is the support for it.
+Their human body, with the eighteen freedoms and advantages, is the support of the body.
 The mind in which it arises is the support of the mind.
 
 A support is like a base.
@@ -125,7 +127,7 @@ So examine yourself:
 - How much do I give?
 - How well do I keep discipline?
 - How much do I practise patience?
-- How much do I practise [[Shamatha|calm abiding]] (ཞི་གནས།) and insight (ལྷག་མཐོང་།)?
+- How much do I practise concentration (བསམ་གཏན།), [[Shamatha|calm abiding]] (ཞི་གནས།) and insight (ལྷག་མཐོང་།)?
 - How well do I understand the wisdom that realises selflessness (བདག་མེད་རྟོགས་པའི་ཤེས་རབ།)?
 
 We should always examine ourselves like this.
@@ -389,6 +391,9 @@ That is the contradiction (འགལ་བ།): everyone hopes to be happy, and 
 At the end we did a little more of the [[Khenpo Tsering — Water Offering|water offering]] ([[Water Torma Offering|the text]]).
 Last time we got as far as OM AH HUM, the mantra NAMAH SARVA TATHAGATA AVALOKITE OM SAMBHARA SAMBHARA HUM, and the offering to the first two guests, the Three Jewels and the protectors.
 
+> [!quote] Added by the interpreter
+> Khenpo will send us the hand gesture for the mantra later.
+
 Two guests are left:
 
 - the beings of the six realms, the guests of compassion (རིགས་དྲུག་སྙིང་རྗེའི་མགྲོན།)
@@ -397,9 +402,6 @@ Two guests are left:
 For these two we recite the names of four tathagatas.
 There is a hand gesture (ཕྱག་རྒྱ།) to go with the recitation.
 Each name has its own power for the hungry ghosts.
-
-> [!quote] Added by the interpreter
-> Khenpo will send us the hand gesture later.
 
 1. **Many Jewels** (རིན་ཆེན་མང་།).
    Some hungry ghosts have no food and no clothes.
@@ -450,6 +452,6 @@ So take good care of them.”
 [^chang]: The comparison for the animals is garbled in the recording, so it comes from [[Khenpo Tshering — The Precious Human Body|the text he sent us]]. The interpreter gives only the hell beings, the hungry ghosts, and the humans and gods.
 [^crore]: A crore is ten million. Khenpo's word is unclear in the recording, and “a hundred crores” is what the interpreter says.
 [^minutes]: Khenpo says སྐར་མ་ལྔ་ལྔ།, “five minutes each”, for the next day. It isn't clear whether that is for each person or for each of the two meditations, and the interpreter leaves it out.
-[^drugs]: “Drugs” is the interpreter's word. Khenpo's own word is unclear in the recording, and later he compares it to eating poison.
+[^drugs]: “Drugs” is the interpreter's word. Khenpo's own word is hard to make out in the recording, and he may be saying it in English.
 [^back]: The verb is unclear in the recording. The interpreter says that with love and compassion for others, we attain enlightenment and they do too.
 [^heard]: The interpreter speaks only of reciting the name. Khenpo says it for the first two names: all the hungry ghosts in the place where it is heard (གོ་ས།).

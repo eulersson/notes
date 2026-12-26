@@ -159,14 +159,54 @@ Focusing on the guests below, recite the names of four tathāgatas. In December 
 | Boundless Body<br>སྐུ་འབྱམས་ཀླས། | It ends the suffering of their narrow throats and of the fire that blazes from their mouths, so they can eat and drink.<br>འདི་བརྗོད་པས་ཡི་དྭགས་མགྲིན་པ་ཕྲ་བ་དང་ཁ་ནས་མེ་འབར་བའི་སྡུག་བསྔལ་བསལ་ནས་ཟས་སྐོམ་ཟ་ཐུབ་པར་བྱེད། |
 | Free From All Fear<br>འཇིགས་པ་ཐམས་ཅད་ཡོངས་སུ་བྲལ་བའི་ལྷ། | It dispels all their terrors and the fear of being harmed.<br>འདི་བརྗོད་པས་ཡི་དྭགས་ཀྱི་འཇིགས་སྐྲག་དང་གནོད་པའི་འཇིགས་པ་ཐམས་ཅད་སེལ་བར་བྱེད། |
 
-### 9. The rest of the text
+He explained them in [[Khenpo Tshering — The Support for Bodhicitta|the class of 23 December 2026]]. There he says that a name helps all the hungry ghosts in the place where it is heard.
 
-The class notes stop here; the text goes on:
-- [[Water Torma Offering#Giving water|Giving water]]: a stream of milk flows from Avalokiteshvara's hand to the pretas; recite OM MANI PADME HUM HRIH 108 times.
-- [[Water Torma Offering#Giving to the pretas|Giving to the pretas]]: OM JALAM IDAM SARVA PRETEBHYAH SVAHA, three times.
-- [[Water Torma Offering#Giving the Dharma|Giving the Dharma]]: the verse "Commit no harmful deed whatsoever…".
-- [[Water Torma Offering#Aspiration|Aspiration]]: "By the power of this generosity…".
+### 9. Giving water
 
+Text: [[Water Torma Offering#Giving water|Giving water]], from འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་གི།
+
+This step and the ones after it come from [[Khenpo Tshering — The Benefits of Bodhicitta|the class of 25 December 2026]].
+
+The first two guests, the Three Jewels and the protectors, have received their water. Turn their two plates upside down: they are not used any more. Now we pour into the other two, one for the beings of the six realms, and one for the pretas together with the karmic creditors. Put a little fried rice in first, and pour the water over it.
+
+During the four names there was nothing to visualise, but here there is. We are Khasarpani Chenrezig: we stretch out one hand, and water streams down from the tips of our fingers. The pretas get water to drink, water to wash their bodies and everything else they want.
+
+### 10. Giving to the pretas
+
+Text: [[Water Torma Offering#Giving to the pretas|Giving to the pretas]], ཨོཾ་ཛ་ལ་མེ་དཾ་སརྦ་པྲེ་ཏ་བྷྱ་སྭཱ་ཧཱ།
+
+While we pour, we recite two mantras together:
+- OM MANI PADME HUM, the mantra of Chenrezig.
+- OM JALAM IDAM SARVA PRETEBHYAH SVAHA, the mantra for giving water to the pretas.
+
+The text gives 108 times for the first and three for the second. Khenpo leaves the number up to each of us.
+
+The pretas need water, but the beings of the six realms don't all need it. So we visualise that all kinds of things come out of the water and go out on the tips of rays of light: food, clothes, money, houses, cars. Each being gets what they want, and so do the karmic creditors, men and women.
+
+At the end we make the wish of the text, "May the hosts of pretas, as many as the grains of sand in the river Ganges, have their thirst quenched and be satisfied!", and think that all of them have now received everything they wanted.
+
+### 11. Giving the Dharma
+
+Text: [[Water Torma Offering#Giving the Dharma|Giving the Dharma]], from སྡིག་པ་ཅི་ཡང་མི་བྱ་ཞིང་།
+
+Up to here it was the giving of material things. Now we give the Dharma, by reciting the words of the Buddha: "Commit no harmful deed whatsoever…".
+
+### 12. Aspiration
+
+Text: [[Water Torma Offering#Aspiration|Aspiration]], from སྦྱིན་པ་རྒྱ་ཆེན་གྱུར་པ་འདི་ཡི་མཐུས།
+
+Recite the aspiration, "By the power of this generosity, grown vast…".
+
+### 13. Seeing the guests off
+
+The text doesn't describe this step. It is the same as in the [[Sur Offering#Seeing the guests off|sur]]:
+- To the first two guests, the Three Jewels and the protectors, we say VAJRA MUH and snap our fingers once. There is a verse to recite before it, but it can be left out.
+- To the other two, we snap our fingers downwards, with the mantra that ends in GACCHA, "go!".[^gaccha]
+
+We both say it and think it: "We have given you your food. Now go."
+
+Then we dedicate the merit, and it is finished. It is also good to recite [[100-Syllable Mantra of Vajrasattva|the mantra of Vajrasattva]], which purifies any mistakes in our recitation or visualisation.
 
 [^lekpa]: The class notes had "Vajrasatto". Vajrasattva isn't a protector, so this is most likely Dorje Lekpa (Vajrasadhu), who with Ekajati and Rahula forms the three main Nyingma protectors. The text names no protectors.
 [^creditors]: Khenpo's name for this guest. The text puts "obstructors and karmic creditors" (བགེག་རིགས་ལན་ཆགས) on the lotus seat.
+[^gaccha]: The middle of this mantra is unclear in the recording. The sur note has སརྦ་བིདྡྷ་གཙྪ།, and it is unsure of the same word.

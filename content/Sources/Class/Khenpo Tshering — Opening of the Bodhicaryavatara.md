@@ -220,6 +220,17 @@ Thanks to this law, when we see a Tibetan book, we only need to look at the begi
 Here it says “Homage to all buddhas and bodhisattvas”.
 So we know that this text is on the side of the sutras.
 
+> [!question] Asked in the class chat, after this class
+> བླ་མ་ལགས། ཁ་སང་དགོང་མོའི་བསྐྱར་སྦྱོང་འཛིན་གྲྭའི་ནང་དུ་དྲི་བ་ཞིག་བྱུང་བས། བླ་མ་ལགས་ཀྱིས་ལན་ཞིག་གནང་རོགས་ཞུ། དྲི་བ་ནི། ཅིའི་ཕྱིར་ཞི་བ་ལྷའི་གསུང་རྩོམ་དེ་དག་མདོ་སྡེའི་སྡེ་ཚན་ནང་དུ་བཞག་ཡོད་དམ་ཞེས་པ་དེ་ཡིན། བླ་མ་ལགས་ལ་ཐུགས་རྗེ་ཆེ་ཞུ།
+>
+> Lama-la, a question came up in yesterday evening's review class.
+> Could you please give us an answer?
+> The question is: why are Shantideva's works placed in the sutra section?
+> Thank you very much, Lama-la.
+
+What Khenpo says here already answers it: the text opens with the homage that belongs to the sutras.
+He doesn't come back to the question in the next two classes.
+
 ### “Buddha”
 
 The Tibetan for “Buddha” is *sangye* (སངས་རྒྱས།), and it has two parts, *sang* and *gye*.

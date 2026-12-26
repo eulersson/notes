@@ -16,6 +16,8 @@ Notes from the teachings of [[Khenpo Tsering]], with images and original transcr
 	- [[Khenpo Tshering — Shantideva|Introduction: the life of Shantideva]] ([[Khenpo Tshering — Shantideva — Transcript|transcript]])
 	- [[7 Wondrous Stories of Shantideva]], the text he sent us after it
 	- [[Khenpo Tshering — Opening of the Bodhicaryavatara|Title to verse 3]]: the title, the homages, and composing without pride ([[Khenpo Tshering — Opening of the Bodhicaryavatara — Transcript|transcript]])
+	- [[Khenpo Tshering — The Support for Bodhicitta|Verses 4 and 5]]: the body and the mind that support bodhicitta ([[Khenpo Tshering — The Support for Bodhicitta — Transcript|transcript]])
+	- [[Khenpo Tshering — The Benefits of Bodhicitta|Verses 6 to 9]]: the benefits of bodhicitta, and how to practise it at home ([[Khenpo Tshering — The Benefits of Bodhicitta — Transcript|transcript]])
 	- [[Khenpo Tshering — The Precious Human Body|The precious human body]]: the eighteen freedoms and advantages of verse 4
 
 ## Mind training
