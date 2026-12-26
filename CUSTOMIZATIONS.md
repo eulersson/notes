@@ -73,6 +73,7 @@ git add package.json package-lock.json
 | Site settings, Quartz plugins and their layout                        | `quartz.config.yaml`                                                                               |
 | Custom plugins added to the build, "Recent" sidebar                   | `quartz.ts`                                                                                        |
 | Transformers (captions, small text, Tibetan, lightbox, video, blocks) | `quartz/plugins/transformers/`                                                                     |
+| Small text, `,,like this,,`, and glosses, `;;like this;;`             | `quartz/plugins/transformers/smallText.ts`; in the vault, the `obsidian-small-text` plugin         |
 | Image widths and floats from layout words in the alias                | `quartz/plugins/transformers/imageCaptions.ts`; in the vault, the `Images.css` snippet             |
 | Images on adjacent lines in one row                                   | `quartz/plugins/transformers/imageCaptions.ts`; in the vault, Minimal Settings' "Image grids"      |
 | Video posters                                                         | `quartz/plugins/emitters/videoPosters.ts`, `quartz/util/video.ts`, cached in `posters/`            |
