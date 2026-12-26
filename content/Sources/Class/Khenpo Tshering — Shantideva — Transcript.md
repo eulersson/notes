@@ -2,9 +2,12 @@
 publish: true
 links:
 - "[[Khenpo Tshering — Shantideva]]"
+- "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
 tags:
 - transcript
 ---
+
+Part of [[Khenpo Tshering — Bodhicaryavatara Teachings]].
 
 The transcript of [[Khenpo Tshering — Shantideva]] ([video](https://www.youtube.com/watch?v=NTxOzLoyrIs)), exactly as speech recognition wrote it, with its mistakes.
 Khenpo's Tibetan was transcribed by Monlam AI, and the interpreter's English by Whisper.

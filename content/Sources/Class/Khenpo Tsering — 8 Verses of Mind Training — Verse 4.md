@@ -2,7 +2,10 @@
 publish: true
 links:
 - "[[Khenpo Tsering]]"
+- "[[Khenpo Tshering — Mind Training Teachings]]"
 ---
+
+Part of [[Khenpo Tshering — Mind Training Teachings|Khenpo's teachings on mind training]].
 
 << [[Khenpo Tsering — 8 Verses of Mind Training — Verse 3| Verse 3]] | [[Khenpo Tsering — 8 Verses of Mind Training — Verse 5| Verse 5]] >>
 

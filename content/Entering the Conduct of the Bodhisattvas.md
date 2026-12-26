@@ -2,6 +2,7 @@
 publish: true
 links:
 - "[[Khenpo Tshering — Shantideva]]"
+- "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
 tags:
 - tibetan
 - buddhism
@@ -271,6 +272,8 @@ are called heirs of the sugatas,
 and receive the homage of the world, with its gods and humans.
 
 ## Source
+
+Khenpo Tshering's classes on this text are collected in [[Khenpo Tshering — Bodhicaryavatara Teachings|his teachings on the *Bodhicaryavatara*]].
 
 - Given to us by [[Khenpo Tsering|Khenpo Tshering]] after [[Khenpo Tshering — Shantideva|his introduction to the text]]: the opening, up to the third verse of the first chapter.
 - Verses 4 to 9, with their headings: posted in the class chat after [[Khenpo Tshering — Opening of the Bodhicaryavatara|the class of 21 December 2026]].

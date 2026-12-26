@@ -2,6 +2,7 @@
 publish: true
 links:
 - "[[Khenpo Tshering — Shantideva]]"
+- "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
 tags:
 - buddhism
 - bodhicitta
@@ -9,6 +10,8 @@ tags:
 aliases:
 - The Seven Wondrous Stories from the Life of the Bodhisattva Shantideva
 ---
+
+Part of [[Khenpo Tshering — Bodhicaryavatara Teachings|Khenpo's teachings on the *Bodhicaryavatara*]].
 
 A text [[Khenpo Tsering|Khenpo Tshering]] sent us after his [[Khenpo Tshering — Shantideva|class on the life of Shantideva]], translated from the Tibetan.
 

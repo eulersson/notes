@@ -1,5 +1,7 @@
 ---
 publish: true
+links:
+- "[[Khenpo Tshering — Mind Training Teachings]]"
 tags:
 - tibetan
 - lojong
@@ -225,6 +227,7 @@ Glossing choices to check:
 
 ## Related
 
+- [[Khenpo Tshering — Mind Training Teachings|Khenpo Tshering's teachings on mind training]]
 - [[Khenpo Tsering — 8 Verses of Mind Training — Verse 1]]
 
 ## Source

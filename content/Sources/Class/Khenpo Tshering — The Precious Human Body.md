@@ -2,6 +2,7 @@
 publish: true
 links:
 - "[[Khenpo Tsering]]"
+- "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
 tags:
 - buddhism
 - buddhist-teaching
@@ -10,6 +11,8 @@ aliases:
 - དལ་འབྱོར་བཅོ་བརྒྱད།
 - Precious Human Body
 ---
+
+Part of [[Khenpo Tshering — Bodhicaryavatara Teachings|Khenpo's teachings on the *Bodhicaryavatara*]].
 
 A text and three pictures [[Khenpo Tsering|Khenpo Tshering]] sent us in the chat of his classes in December 2026, translated from the Tibetan.
 It explains the “freedoms and advantages” of [[Entering the Conduct of the Bodhisattvas#Verse 4 — The body as the support|verse 4 of the *Bodhicaryavatara*]], and why they are so hard to find.

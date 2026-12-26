@@ -2,6 +2,7 @@
 publish: true
 links:
 - "[[Khenpo Tsering]]"
+- "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
 tags:
 - buddhism
 - bodhicitta
@@ -10,6 +11,8 @@ aliases:
 - རྒྱལ་སྲས།
 - ངོ་མཚར་བའི་གཏམ་བདུན།
 ---
+
+Part of [[Khenpo Tshering — Bodhicaryavatara Teachings|Khenpo's teachings on the *Bodhicaryavatara*]].
 
 Khenpo Tshering's class of 18 December 2026 on the life of [[Shantideva]], an introduction before starting the *[[Entering the Conduct of the Bodhisattvas|Bodhicaryavatara]]* ([video](https://www.youtube.com/watch?v=NTxOzLoyrIs)).
 It is translated from Khenpo's Tibetan and checked against the interpreter's English.

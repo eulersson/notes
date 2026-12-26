@@ -2,9 +2,12 @@
 publish: true
 links:
 - "[[Khenpo Tshering — Opening of the Bodhicaryavatara]]"
+- "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
 tags:
 - transcript
 ---
+
+Part of [[Khenpo Tshering — Bodhicaryavatara Teachings]].
 
 The transcript of [[Khenpo Tshering — Opening of the Bodhicaryavatara]] ([video](https://www.youtube.com/watch?v=2Xy44oQmnPE)), exactly as speech recognition wrote it, with its mistakes.
 Khenpo's Tibetan was transcribed by Monlam AI, and the interpreter's English by Whisper.
