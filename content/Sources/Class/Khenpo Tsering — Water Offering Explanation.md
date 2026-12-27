@@ -1,5 +1,6 @@
 ---
 publish: true
+khenpo: true
 links:
 - "[[Khenpo Tsering]]"
 tags:
@@ -11,7 +12,7 @@ aliases:
 - Concise Pungtor
 ---
 
-Khenpo Tsering's explanation of the water torma (ཆུ་གཏོར་), following Jigme Lingpa's [[Water Torma Offering]].
+Khenpo Tsering's explanation of the water torma (ཆུ་གཏོར་), following Jigme Lingpa's [[Water Torma Offering Prayer]].
 
 Visualising ourselves as Khasarpani, we offer water, with milk and pills, to four kinds of guests, all present within the body of Vairocana: the Three Jewels, the protectors, the beings of the six realms, and our karmic creditors.
 
@@ -31,7 +32,7 @@ So the Buddha taught ways (*sutras*) to help the pretas:
 
 ## The text
 
-There are several versions of the water offering. The one Khenpo teaches is the [[Longchen Nyingthig|Nyingthik]] one, authored by [[Jigme Lingpa]]: his *Concise Stacked-Pills Torma Offering* (སྤུངས་གཏོར་བསྡུས་པ།), in [[Water Torma Offering]].
+There are several versions of the water offering. The one Khenpo teaches is the [[Longchen Nyingthig|Nyingthik]] one, authored by [[Jigme Lingpa]]: his *Concise Stacked-Pills Torma Offering* (སྤུངས་གཏོར་བསྡུས་པ།), in [[Water Torma Offering Prayer]].
 
 It is collected in the Longchen Nyingtik root volumes (*klong chen snying thig rtsa pod*, Shechen Publications, 1994, vol. 3, pp. 662–664), and Lotsawa House has an [English translation](https://www.lotsawahouse.org/tibetan-masters/jigme-lingpa/concise-pungtor).
 
@@ -80,7 +81,7 @@ Each step links to its part of the text, where the Tibetan is glossed and transl
 
 ### 1. Refuge and bodhicitta
 
-Text: [[Water Torma Offering#Refuge and bodhicitta|Refuge and bodhicitta]], from སངས་རྒྱས་ཆོས་དང་ཚོགས་ཀྱི་མཆོག་རྣམས་ལ། (three times).
+Text: [[Water Torma Offering Prayer#Refuge and bodhicitta|Refuge and bodhicitta]], from སངས་རྒྱས་ཆོས་དང་ཚོགས་ཀྱི་མཆོག་རྣམས་ལ། (three times).
 
 Before practising any Dharma, refuge and bodhicitta are most important. Without them this activity is no cause for enlightenment:
 - Without refuge it's just being like non-Buddhists.
@@ -88,13 +89,13 @@ Before practising any Dharma, refuge and bodhicitta are most important. Without 
 
 ### 2. Emptiness
 
-Text: [[Water Torma Offering#Emptiness|Emptiness]], ཨོཾ་སྭ་བྷཱ་ཝ་སོགས།
+Text: [[Water Torma Offering Prayer#Emptiness|Emptiness]], ཨོཾ་སྭ་བྷཱ་ཝ་སོགས།
 
 When practising the deity (method) we must go into **union** with emptiness (wisdom). Without the union of both there's no enlightenment: method alone or wisdom alone does not bring you there.
 
 ### 3. Yourself as Khasarpani
 
-Text: [[Water Torma Offering#Visualisation|Visualisation]], from སྟོང་པའི་ངང་ལས་སྐད་ཅིག་དྲན་རྫོགས་སུ།
+Text: [[Water Torma Offering Prayer#Visualisation|Visualisation]], from སྟོང་པའི་ངང་ལས་སྐད་ཅིག་དྲན་རྫོགས་སུ།
 
 Out of emptiness, visualise yourself as Khasarpani Chenrezig, but aware that he doesn't truly exist. He stands, with his right hand in the gesture of supreme giving. When giving or offering it's nicer to offer with the palm facing upwards.
 
@@ -102,7 +103,7 @@ Out of emptiness, visualise yourself as Khasarpani Chenrezig, but aware that he 
 
 ### 4. Vairocana and the four guests
 
-Text: [[Water Torma Offering#Visualisation|Visualisation]], from མདུན་དུ་རྣམ་པར་སྣང་མཛད་གངས་ཆེན་མཚོ།
+Text: [[Water Torma Offering Prayer#Visualisation|Visualisation]], from མདུན་དུ་རྣམ་པར་སྣང་མཛད་གངས་ཆེན་མཚོ།
 
 In front of us we visualise Vairocana Great Glacial Ocean (རྣམ་པར་སྣང་མཛད་གངས་ཆེན་མཚོ།). All realms are complete within his body, which is why we visualise him: every guest of the offering is present in one figure. In the Nyingma tradition "Glacial Ocean" is an epithet of the buddhas of the five families; the glacial oceans are said to come from scented water flowing from their bodies, and all world systems arise from them.
 
@@ -122,7 +123,7 @@ The guests fill his body at four levels, from his crown down to his lotus seat:
 
 ### 5. The six syllables at the heart
 
-Text: [[Water Torma Offering#Visualisation|Visualisation]], from ཐུགས་ཀར་ཡི་གེ་དྲུག་མའི་འོད་ཟེར་གྱིས།
+Text: [[Water Torma Offering Prayer#Visualisation|Visualisation]], from ཐུགས་ཀར་ཡི་གེ་དྲུག་མའི་འོད་ཟེར་གྱིས།
 
 At the heart of Khasarpani there's a white lotus (no sun nor moon discs), with the syllable HRIH in its centre and OM MANI PADME HUM spinning around it. Rays of light shoot out to all beings in all realms: they please the guests above, and melt away the misdeeds and obscurations of the guests below, and the three realms become a pure land. Recite OM MANI PADME HUM HRIH 108 times.
 
@@ -130,7 +131,7 @@ Up to this point the [[Sur Offering|sur]] offering is the same; from here on it 
 
 ### 6. Blessing the offering
 
-Text: [[Water Torma Offering#Blessing the offering|Blessing the offering]], from ཧྲཱིཿ བདག་ཉིད་ཐུགས་ལས་བྷྲཱུྃ་ཆད་ཡོངས་གྱུར་ལས།, and [[Water Torma Offering#The offering|The offering]].
+Text: [[Water Torma Offering Prayer#Blessing the offering|Blessing the offering]], from ཧྲཱིཿ བདག་ཉིད་ཐུགས་ལས་བྷྲཱུྃ་ཆད་ཡོངས་གྱུར་ལས།, and [[Water Torma Offering Prayer#The offering|The offering]].
 
 The offering plates are in front of us. A BHRUM (བྷྲཱུྃ) comes out of our heart and dissolves into the water, and the plate becomes a jewelled vessel as vast as the whole universe: when putting the water, we visualise it as a big bowl, as in the image below. Inside it, OM AH HUM melt into an ocean of nectar, a sky-treasury of everything one could enjoy: whatever anyone could wish for, we visualise it and offer it.
 
@@ -140,7 +141,7 @@ Then say the offering verse, and recite OM AH HUM seven times.
 
 ### 7. Pouring the water
 
-Text: [[Water Torma Offering#The Flaming Mouth dhāraṇī|The Flaming Mouth dhāraṇī]], ན་མཿསརྦ་ཏ་ཐཱ་ག་ཏ་ཨ་ཝ་ལོ་ཀི་ཏེ་སོགས།
+Text: [[Water Torma Offering Prayer#The Flaming Mouth dhāraṇī|The Flaming Mouth dhāraṇī]], ན་མཿསརྦ་ཏ་ཐཱ་ག་ཏ་ཨ་ཝ་ལོ་ཀི་ཏེ་སོགས།
 
 Recite NAMAH SARVA TATHAGATA AVALOKITE OM SAMBHARA SAMBHARA HUM, and pour once each time you recite it: 108 times, offering as many drops of water and pills.
 
@@ -148,7 +149,7 @@ Recite NAMAH SARVA TATHAGATA AVALOKITE OM SAMBHARA SAMBHARA HUM, and pour once e
 
 ### 8. The four tathāgatas
 
-Text: [[Water Torma Offering#The four tathāgatas|The four tathāgatas]], from དེ་བཞིན་གཤེགས་པ་རིན་ཆེན་མང་ལ་ཕྱག་འཚལ་ལོ།
+Text: [[Water Torma Offering Prayer#The four tathāgatas|The four tathāgatas]], from དེ་བཞིན་གཤེགས་པ་རིན་ཆེན་མང་ལ་ཕྱག་འཚལ་ལོ།
 
 Focusing on the guests below, recite the names of four tathāgatas. In December 2026 Khenpo sent us what reciting each name does for the pretas:
 
@@ -163,7 +164,7 @@ He explained them in [[Khenpo Tshering — The Support for Bodhicitta|the class 
 
 ### 9. Giving water
 
-Text: [[Water Torma Offering#Giving water|Giving water]], from འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་གི།
+Text: [[Water Torma Offering Prayer#Giving water|Giving water]], from འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་གི།
 
 This step and the ones after it come from [[Khenpo Tshering — The Benefits of Bodhicitta|the class of 25 December 2026]].
 
@@ -173,7 +174,7 @@ During the four names there was nothing to visualise, but here there is. We are 
 
 ### 10. Giving to the pretas
 
-Text: [[Water Torma Offering#Giving to the pretas|Giving to the pretas]], ཨོཾ་ཛ་ལ་མེ་དཾ་སརྦ་པྲེ་ཏ་བྷྱ་སྭཱ་ཧཱ།
+Text: [[Water Torma Offering Prayer#Giving to the pretas|Giving to the pretas]], ཨོཾ་ཛ་ལ་མེ་དཾ་སརྦ་པྲེ་ཏ་བྷྱ་སྭཱ་ཧཱ།
 
 While we pour, we recite two mantras together:
 - OM MANI PADME HUM, the mantra of Chenrezig.
@@ -187,13 +188,13 @@ At the end we make the wish of the text, "May the hosts of pretas, as many as th
 
 ### 11. Giving the Dharma
 
-Text: [[Water Torma Offering#Giving the Dharma|Giving the Dharma]], from སྡིག་པ་ཅི་ཡང་མི་བྱ་ཞིང་།
+Text: [[Water Torma Offering Prayer#Giving the Dharma|Giving the Dharma]], from སྡིག་པ་ཅི་ཡང་མི་བྱ་ཞིང་།
 
 Up to here it was the giving of material things. Now we give the Dharma, by reciting the words of the Buddha: "Commit no harmful deed whatsoever…".
 
 ### 12. Aspiration
 
-Text: [[Water Torma Offering#Aspiration|Aspiration]], from སྦྱིན་པ་རྒྱ་ཆེན་གྱུར་པ་འདི་ཡི་མཐུས།
+Text: [[Water Torma Offering Prayer#Aspiration|Aspiration]], from སྦྱིན་པ་རྒྱ་ཆེན་གྱུར་པ་འདི་ཡི་མཐུས།
 
 Recite the aspiration, "By the power of this generosity, grown vast…".
 
@@ -206,6 +207,10 @@ The text doesn't describe this step. It is the same as in the [[Sur Offering#See
 We both say it and think it: "We have given you your food. Now go."
 
 Then we dedicate the merit, and it is finished. It is also good to recite [[100-Syllable Mantra of Vajrasattva|the mantra of Vajrasattva]], which purifies any mistakes in our recitation or visualisation.
+
+## The full prayer
+
+![[Water Torma Offering Prayer]]
 
 [^lekpa]: The class notes had "Vajrasatto". Vajrasattva isn't a protector, so this is most likely Dorje Lekpa (Vajrasadhu), who with Ekajati and Rahula forms the three main Nyingma protectors. The text names no protectors.
 [^creditors]: Khenpo's name for this guest. The text puts "obstructors and karmic creditors" (བགེག་རིགས་ལན་ཆགས) on the lotus seat.

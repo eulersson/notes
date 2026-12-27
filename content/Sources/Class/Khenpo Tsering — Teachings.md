@@ -46,7 +46,7 @@ Notes from the teachings of [[Khenpo Tsering]], with images and original transcr
 
 ## Rituals and prayers
 
-- [[Khenpo Tsering — Water Offering|Water Offering]]
+- [[Khenpo Tsering — Water Offering Explanation|Water Offering]]
 	- [[Sur Offering Instead of Pesticides and Hail]]
 - [[Khenpo Tshering — 5 Parts of the Feast Offering|Feast offering]]: its five parts, and what each is for
 - [[Prayer Before & After Khenpo Tsering Class|Prayers before and after class]]

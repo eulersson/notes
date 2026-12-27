@@ -1,5 +1,10 @@
 ---
 publish: true
+cycle: "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
+class: 3
+date: 2026-12-23
+video: 8ORifqENzzI
+description: "The body and the mind that support bodhicitta, loving ourselves and others, and the last two guests of the water offering"
 links:
 - "[[Khenpo Tsering]]"
 - "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
@@ -388,7 +393,7 @@ That is the contradiction (འགལ་བ།): everyone hopes to be happy, and 
 
 ## The water offering: the last two guests
 
-At the end we did a little more of the [[Khenpo Tsering — Water Offering|water offering]] ([[Water Torma Offering|the text]]).
+At the end we did a little more of the [[Khenpo Tsering — Water Offering Explanation|water offering]] ([[Water Torma Offering Prayer|the text]]).
 Last time we got as far as OM AH HUM, the mantra NAMAH SARVA TATHAGATA AVALOKITE OM SAMBHARA SAMBHARA HUM, and the offering to the first two guests, the Three Jewels and the protectors.
 
 > [!quote] Added by the interpreter

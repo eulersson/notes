@@ -1,5 +1,6 @@
 ---
 publish: true
+cycle: "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
 links:
 - "[[Khenpo Tshering — The Benefits of Bodhicitta]]"
 - "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"

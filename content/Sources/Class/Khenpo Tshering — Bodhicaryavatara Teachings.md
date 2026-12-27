@@ -1,5 +1,12 @@
 ---
 publish: true
+cycle: "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
+root: "[[Entering the Conduct of the Bodhisattvas]]"
+name_bo: སྤྱོད་འཇུག
+name_en: Bodhicaryavatara
+name_vi: Nhập Bồ Tát Hạnh
+description: "Khenpo’s classes on Shantideva’s Bodhicaryavatara, also known as The Way of the Bodhisattva, which he began in December 2026."
+description_vi: "Các buổi giảng của Khenpo về Nhập Bồ Tát Hạnh của Ngài Shantideva (Tịch Thiên), bắt đầu từ tháng 12 năm 2026."
 links:
 - "[[Khenpo Tsering]]"
 - "[[Khenpo Tsering — Teachings]]"

@@ -18,7 +18,7 @@ The glosses are in [[Sur Offering — Glosses]], one table per part.
 > - The long prayer is Jigme Lingpa's *White Sur That Pervades All Realms* (དཀར་གསུར་ཞིང་ཁམས་ཀུན་ཁྱབ།), in the Longchen Nyingtik root volumes (*klong chen snying thig rtsa pod*, Shechen Publications, 2007, vol. 3, pp. 664–670).
 >   Its Tibetan here is [Lotsawa House's](https://www.lotsawahouse.org/bo/tibetan-masters/jigme-lingpa/white-sur-offering), which also has an [English translation](https://www.lotsawahouse.org/tibetan-masters/jigme-lingpa/white-sur-offering) by Han Kop (2023), with notes from Orgyen Tobgyal Rinpoche.
 >   It is signed Rangjung Dorje, one of Jigme Lingpa's names.
-> - The visualization verses come from the text just before it in the same volume, Jigme Lingpa's water torma, the [[Water Torma Offering]].
+> - The visualization verses come from the text just before it in the same volume, Jigme Lingpa's water torma, the [[Water Torma Offering Prayer]].
 > - The short prayer is by Jamyang Khyentse Wangpo, according to its colophon.
 > - The refuge, the four immeasurables, the verses of Dharma giving, the Vajrasattva mantra and the dedications are the standard ones, as in this vault's own copies.
 
@@ -237,7 +237,7 @@ Within the regions of Vairocana's body, visualize the four classes of guests who
 
 ### The common prayer: visualization
 
-These verses are from Jigme Lingpa's [[Water Torma Offering]]:
+These verses are from Jigme Lingpa's [[Water Torma Offering Prayer]]:
 
 | Tibetan | English |
 | --- | --- |
@@ -614,7 +614,7 @@ For the dead person we offer vegetarian food in small bowls, set out in a row in
 Include some of the substances above, and alcohol too, but no meat or blood.
 Add a small plate of small pieces of clean cloth, and the dishes the dead person loved.
 
-Then we pray to the buddhas and take refuge in the Three Jewels, and pay homage to the four tathāgatas, in the words of the [[Water Torma Offering#The four tathāgatas|water torma]]:
+Then we pray to the buddhas and take refuge in the Three Jewels, and pay homage to the four tathāgatas, in the words of the [[Water Torma Offering Prayer#The four tathāgatas|water torma]]:
 
 | Tibetan | English |
 | --- | --- |

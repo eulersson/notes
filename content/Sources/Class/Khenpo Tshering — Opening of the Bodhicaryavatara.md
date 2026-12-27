@@ -1,5 +1,10 @@
 ---
 publish: true
+cycle: "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
+class: 2
+date: 2026-12-21
+video: 2Xy44oQmnPE
+description: "The title, the homages, and composing without pride"
 links:
 - "[[Khenpo Tsering]]"
 - "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"

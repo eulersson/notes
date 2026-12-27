@@ -1,5 +1,6 @@
 ---
 publish: true
+khenpo: true
 tags:
 - tibetan
 - tibetan-language

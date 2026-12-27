@@ -1,5 +1,10 @@
 ---
 publish: true
+cycle: "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
+class: 4
+date: 2026-12-25
+video: bkPj2JlgDkM
+description: "Why bodhicitta surpasses every other virtue, the new name and status it gives, practising it at home, and the end of the water offering"
 links:
 - "[[Khenpo Tsering]]"
 - "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
@@ -27,7 +32,7 @@ In short:
 - The trouble of our time is in the mind, and the practice of bodhicitta helps with it.
 - We practise first and teach afterwards, as we taste a dish before we describe it.
 - We begin in our own family, by thinking of each other as equals.
-- We finished the [[Khenpo Tsering — Water Offering|water offering]], and Khenpo explained why the ritual text matters.
+- We finished the [[Khenpo Tsering — Water Offering Explanation|water offering]], and Khenpo explained why the ritual text matters.
 
 ## Where we are
 
@@ -515,7 +520,7 @@ Our mind can't turn to all sentient beings from the very first.
 
 ## The water offering: to the end
 
-There was a part left of the [[Khenpo Tsering — Water Offering|water offering]] ([[Water Torma Offering|the text]]).
+There was a part left of the [[Khenpo Tsering — Water Offering Explanation|water offering]] ([[Water Torma Offering Prayer|the text]]).
 
 ### The first two bowls
 
@@ -530,14 +535,14 @@ The other is for the hungry ghosts, together with those we owe a karmic debt (�
 
 ### The four names
 
-First we recite [[Water Torma Offering#The four tathāgatas|the names of the four tathagatas]], as we learned last time.
+First we recite [[Water Torma Offering Prayer#The four tathāgatas|the names of the four tathagatas]], as we learned last time.
 While we recite them there is nothing to visualise.
 We only make the hand gesture (ཕྱག་རྒྱ།).
 It is the sound that helps the hungry ghosts.
 
 ### Giving the water
 
-Next comes [[Water Torma Offering#Giving water|the verse]] that begins འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་གི།, “From the hand of noble Avalokiteshvara”.
+Next comes [[Water Torma Offering Prayer#Giving water|the verse]] that begins འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་གི།, “From the hand of noble Avalokiteshvara”.
 Here we do visualise.
 
 We are Chenrezig, as we already visualised before.
@@ -559,7 +564,7 @@ Put a little fried rice in the bowls first, and then pour the water over it.
 There are two mantras, and we recite them together while we pour:
 
 - **OM MANI PADME HUM** is the mantra of Chenrezig.
-- **OM JALAM IDAM SARVA PRETEBHYAH SVAHA** is the mantra for [[Water Torma Offering#Giving to the pretas|giving water to the hungry ghosts]].
+- **OM JALAM IDAM SARVA PRETEBHYAH SVAHA** is the mantra for [[Water Torma Offering Prayer#Giving to the pretas|giving water to the hungry ghosts]].
 
 Where Khenpo comes from, there are people who accumulate a hundred thousand of them.
 How many we recite is up to each of us.
@@ -595,14 +600,14 @@ The mind thinks that the creditors, the hungry ghosts and all the beings of the 
 ### Giving the Dharma
 
 Up to here, it was the giving of material things (ཟང་ཟིང་གི་སྦྱིན་པ།).
-Now comes [[Water Torma Offering#Giving the Dharma|the giving of the Dharma]] (ཆོས་ཀྱི་སྦྱིན་པ།), with the verse that begins སྡིག་པ་ཅི་ཡང་མི་བྱ་ཞིང་།, “Commit no harmful deed whatsoever”.
+Now comes [[Water Torma Offering Prayer#Giving the Dharma|the giving of the Dharma]] (ཆོས་ཀྱི་སྦྱིན་པ།), with the verse that begins སྡིག་པ་ཅི་ཡང་མི་བྱ་ཞིང་།, “Commit no harmful deed whatsoever”.
 These are the words of the Buddha.
 
 > [!quote] Added by the interpreter
 > To these guests we don't say that we “offer”.
 > We say that we “give”.
 
-After it comes [[Water Torma Offering#Aspiration|the aspiration]], སྦྱིན་པ་རྒྱ་ཆེན་གྱུར་པ་འདི་ཡི་མཐུས།, “By the power of this generosity, grown vast”.
+After it comes [[Water Torma Offering Prayer#Aspiration|the aspiration]], སྦྱིན་པ་རྒྱ་ཆེན་གྱུར་པ་འདི་ཡི་མཐུས།, “By the power of this generosity, grown vast”.
 
 ### Seeing the guests off
 

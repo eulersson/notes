@@ -2,7 +2,7 @@
 publish: true
 ---
 
-[[Khenpo Tsering]] when he explains the [[Khenpo Tsering — Water Offering]], in the part of offering to the *pretas* (hungry ghosts) he explained this example of its benefits.
+[[Khenpo Tsering]] when he explains the [[Khenpo Tsering — Water Offering Explanation]], in the part of offering to the *pretas* (hungry ghosts) he explained this example of its benefits.
 
 In Tibet, still, despite China offering free pesticides for the vegetable and crop farmers, they are reluctant to use them. He saw how those farmers by offering *sur* the black little insects went away.
 

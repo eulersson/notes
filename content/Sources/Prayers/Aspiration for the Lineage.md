@@ -17,24 +17,24 @@ aliases:
 མཚུངས་མེད་བླ་མའི་བསྟན་པ་སྲིད་མཐའི་བར། །
 བཤད་སྒྲུབ་ཐོས་བསམ་སྒོམ་པས་འཛིན་གྱུར་ཅིག །
 
-## Translation & Gloss
+## Translation
 
 ![[Tibetan Gloss Conventions#^gloss-key]]
 
 ### Verse 1
 
 ཐུབ་བསྟན་མཛེས་པའི་རྒྱན་གཅིག་ཀློང་ཆེན་པ། །
-Buddha-teaching beautify NOM.GEN ornament sole Longchenpa
+;;Buddha-teaching beautify NOM.GEN ornament sole Longchenpa;;
 Longchenpa, sole ornament adorning the Buddha's teaching,
 
 བཤད་སྒྲུབ་བསྟན་པའི་མངའ་བདག་འཇིགས་མེད་གླིང༌། །
-exposition practice teaching GEN sovereign Jigme-Lingpa
+;;exposition practice teaching GEN sovereign Jigme-Lingpa;;
 Jigme Lingpa, sovereign of the teachings of exposition and practice —
 
 མཚུངས་མེད་བླ་མའི་བསྟན་པ་སྲིད་མཐའི་བར། །
-equal NEG.exist guru GEN teaching existence end.GEN until
+;;equal NEG.exist guru GEN teaching existence end.GEN until;;
 May the teaching of these peerless gurus, until existence ends,
 
 བཤད་སྒྲུབ་ཐོས་བསམ་སྒོམ་པས་འཛིན་གྱུར་ཅིག །
-exposition practice hear think meditate NOM.INS hold become OPT
+;;exposition practice hear think meditate NOM.INS hold become OPT;;
 Be upheld through teaching and practice, hearing, reflection and meditation!

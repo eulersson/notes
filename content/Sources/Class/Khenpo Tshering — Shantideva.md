@@ -1,5 +1,10 @@
 ---
 publish: true
+cycle: "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
+class: 1
+date: 2026-12-18
+video: NTxOzLoyrIs
+description: "The introduction: bodhicitta and dedication, Nalanda, and the seven wondrous stories"
 links:
 - "[[Khenpo Tsering]]"
 - "[[Khenpo Tshering — Bodhicaryavatara Teachings]]"
