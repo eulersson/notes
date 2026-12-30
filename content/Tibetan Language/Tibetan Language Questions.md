@@ -91,3 +91,43 @@ If neither sounds natural, what would you say?
 Thank you so much
 
 ---
+
+## Briefly (ཁྱུག་ཙམ་ and མདོར་བསྡུས་)
+
+Could you help me with two words? 🙏
+
+ཁྱུག་ཙམ་ and མདོར་བསྡུས་ both seem to mean “briefly”.
+My guess is that ཁྱུག་ཙམ་ is about time (quickly, in a flash, as in གློག་འཁྱུག་) and མདོར་བསྡུས་ about content (condensed, only the main points).
+I'd like to see where both work and where only one does.
+
+*1.* For “I'll tell you briefly”, do both sound natural? Is there a difference?
+I'm checking whether they mean the same here. I'd guess a) means without taking long and b) giving only the main points, and that b) sounds more formal, like a written text.
+a) ངས་ཁྱུག་ཙམ་ལབ་ཀྱི་ཡིན།
+b) ངས་མདོར་བསྡུས་ནས་ལབ་ཀྱི་ཡིན།
+
+*2.* For “He wrote a short history of Tibet”, which is right?
+I'm checking whether ཁྱུག་ཙམ་ can make a text short, as མདོར་བསྡུས་ does in སྔོན་འགྲོ་མདོར་བསྡུས་ “abridged preliminaries”. I'd say only a): I'd read b) as “he wrote the history quickly”, which says nothing about how long it is.
+a) ཁོང་གིས་བོད་ཀྱི་ལོ་རྒྱུས་མདོར་བསྡུས་ཤིག་བྲིས་པ་རེད།
+b) ཁོང་གིས་བོད་ཀྱི་ལོ་རྒྱུས་ཁྱུག་ཙམ་བྲིས་པ་རེད།
+
+*3.* For “I had a quick look at your letter”, which is right?
+I'm checking whether མདོར་བསྡུས་ can go with an action that is short in time but has no content to condense. I'd say only a), since a look can be quick but not summarized.
+a) ངས་ཁྱེད་རང་གི་ཡི་གེ་ཁྱུག་ཙམ་བལྟས་པ་ཡིན།
+b) ངས་ཁྱེད་རང་གི་ཡི་གེ་མདོར་བསྡུས་ནས་བལྟས་པ་ཡིན།
+
+*4.* For “Wait a moment”, can I say a)?
+I'm checking whether ཁྱུག་ཙམ་ also means “for a short while”, or only “quickly, in a flash”. I'd say b) is the usual way, and a) works only if ཁྱུག་ཙམ་ covers a length of time.
+a) ཁྱུག་ཙམ་སྒུག་དང་།
+b) ཏོག་ཙམ་སྒུག་དང་།
+
+*5.* For “In short, he is a good person”, which is right?
+I'm checking whether ཁྱུག་ཙམ་ can sum up what came before, as མདོར་བསྡུས་ན་ does. I'd say only a), since summing up is about content, not time.
+a) མདོར་བསྡུས་ན། ཁོང་མི་ཡག་པོ་ཞིག་རེད།
+b) ཁྱུག་ཙམ་ལབ་ན། ཁོང་མི་ཡག་པོ་ཞིག་རེད།
+
+*6.* Where else would you use ཁྱུག་ཙམ་? One or two everyday sentences would help a lot.
+I'm checking what else it covers, since I couldn't find it in my dictionaries, only ཁྱུག་ on its own (“flash, move quickly”).
+
+Thank you so much
+
+---
