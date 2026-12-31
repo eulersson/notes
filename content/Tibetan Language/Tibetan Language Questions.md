@@ -131,3 +131,34 @@ I'm checking what else it covers, since I couldn't find it in my dictionaries, o
 Thank you so much
 
 ---
+
+## The verbalizer “send” in each tense (གཏོང་ and བཏང་)
+
+Could you help me with the verbalizer གཏོང་ / བཏང་? 🙏
+
+	I see some verbs written with གཏོང་ and others with བཏང་:
+ཉེས་ཆད་གཏོང་བ། དྲིལ་བརྡ་གཏོང་བ། ཉེན་བརྡ་གཏོང་བ།
+སྐད་འཕྲིན་བཏང་བ། འཕུར་མཉེད་བཏང་བ། འཕུར་འཕུར་བཏང་བ།
+I'd like to know whether each verb keeps its own form, or whether the form follows the tense: གཏོང་ for the present and future, བཏང་ for the past.
+
+*1.* Does each of these verbs always take the same form, or can all six take either?
+I'm checking whether the form belongs to each verb, the way the verbalizer itself does (ལས་ཀ་བྱེད་, never ལས་ཀ་བཏང་), or only to the tense. I'd say only the tense, since my textbook names the same verb both ways in one lesson: གླིང་ག་གཏོང་བ། in the title, གླིང་ག་བཏང་ in the word list.
+
+*2.* For “I'll send him a message tomorrow”, which would you say? And which would you write?
+I'm checking whether people say བཏང་ in the future too. My textbook writes the future as བཏང་(གཏོང་)གི་ཡིན།, and sometimes only བཏང་གི་རེད།, so I'd guess a) when speaking and b) in careful writing.
+a) ངས་སང་ཉིན་ཁོང་ལ་སྐད་འཕྲིན་བཏང་གི་ཡིན།
+b) ངས་སང་ཉིན་ཁོང་ལ་སྐད་འཕྲིན་གཏོང་གི་ཡིན།
+
+*3.* For “The teacher punished him”, which is right?
+I'm checking the other way round: whether a verb I found with གཏོང་ still takes བཏང་ in the past. I'd say only a), since my textbook always has བཏང་ in the past (བཏང་པ་ཡིན།, བཏང་སོང་།).
+a) དགེ་རྒན་གྱིས་ཁོ་ལ་ཉེས་ཆད་བཏང་སོང་།
+b) དགེ་རྒན་གྱིས་ཁོ་ལ་ཉེས་ཆད་གཏོང་སོང་།
+
+*4.* For “Send him a message!”, which would you say?
+I'm checking whether the imperative ཐོངས་ is still used when speaking, or whether བཏང་ covers that too. My textbook gives ཐོངས་ only in its table of written forms, so I have no guess.
+a) ཁོང་ལ་སྐད་འཕྲིན་ཐོངས།
+b) ཁོང་ལ་སྐད་འཕྲིན་བཏང་།
+
+Thank you so much
+
+---
